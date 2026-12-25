@@ -25,7 +25,8 @@
 - **自然连唱，不再「一顿一顿」**：整句 TTS 连读（禁逗号分字）+ `duration_factor` 控速 + `afftdn` 去噪（禁 `loudnorm` 抬底噪）；参考音严格筛查单人无 BGM、发声张力与音域匹配。
 - **`fa_slice.py` 强制对齐**：FunASR `fa-zh` 逐字对齐 + 辅音能量谷保护 + 去起音死静音；`post` 轻量 HPF / 去嘶声。
 - **`--tune-preset crisp / natural`**：一键启用 `--no-preserve-consonant --smart-long-hold --link-legato --glide-ms 24 --pcenter-align 40 --ref-follow-strength 0.96 --pitch-quantize 0.25 --presence-db 2.6 --vocal-drive 0.22 --level-strength 0.35 --fade-in-ms 3.0 --voiced-ap-scale 0.78`，全音节歌唱化辅音压缩 + 元音延音、字头激励、连续 F0 彩带与分频去气声；另有 `--formant-shift`、`--voiced-ap-scale` 等细调旋钮。
-- **可验收**：`check_melody.py`（调后纯净干声 vs 真实原唱人声 F0）、`check_sync.py`、三份离线单测，以及逐字时值表、ASR 清晰度与画面文字审计清单。
+- **程序化舞台 MV**：`mv_studio.py` 用一份 `plan.json` 从零出 720p/30fps 分镜成片——月夜/舞台/红幕/CRT/标题卡场景，26 种生成式矢量道具（奖牌、金元宝、皇冠、狼、龙、收音机、话筒、手铐、法典…），RGBA 角色头贴，原片切片卡片，逐字高亮歌词（上下行错时），震动/闪白/红蓝警灯/切点干扰/淡出；支持 `custom` Python 场景钩子与 `--audio` 封装（详见 [references/mv-studio.md](references/mv-studio.md)）。
+- **可验收**：`check_melody.py`（调后纯净干声 vs 真实原唱人声 F0）、`check_sync.py`、四份离线单测，以及逐字时值表、ASR 清晰度与画面文字审计清单。
 
 ---
 
@@ -57,7 +58,12 @@ python scripts/pitch_lock_tune.py \
 python scripts/vocal_instrument.py --list-presets
 python scripts/vocal_instrument.py --preset otto_dudu --mode lead --music music.wav --out-dir out
 
-# 5) 单测与成片检查
+# 5) 从零程序化分镜 MV（无现成 MV 时）
+python scripts/mv_studio.py --list-assets
+python scripts/mv_studio.py --plan examples/mv_studio_demo_plan.json --stills 0.2,3.1,6.0 --outdir stills
+python scripts/mv_studio.py --plan work/plan.json --out work/final.mp4 --audio work/master.wav --audio-filter "apad,volume=-1.0dB"
+
+# 6) 单测与成片检查
 python -m unittest discover -s scripts -p "test_*.py"
 python scripts/check_melody.py
 python scripts/check_sync.py
@@ -81,6 +87,7 @@ scripts/
   fa_slice.py / pitch_lock_tune.py / singing.py / legato.py / vocal_instrument.py / dudu_lead.py
   clone_voice.py / clone_corpus.py / clone_voice_*_worker.py
   extract_melody.py / bighead_track.py / comfy_gen.py / meme_video.py / lyrics_mv.py
+  mv_studio.py                  # 程序化舞台 MV（plan.json -> mp4/stills，道具/头贴/切片卡/逐字歌词/全局特效）
   check_melody.py / check_sync.py / test_*.py
 ```
 
