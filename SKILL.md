@@ -29,6 +29,7 @@ description: 制作、修改和验收电棍（otto）音 MAD、鬼畜调音、�
 | 原声缺字、改词或配音 | 见 [本地语音克隆](references/voice-cloning-local.md)。按句生成再按音节调音，核对 manifest、发音和实际文件。关键梗可单独用原声替换并复验边界。 |
 | 重编乐器、用“嘟”做伪唢呐、修拍感或检查封装 | 见 [采样编曲、节奏与交付](references/rhythm-and-delivery.md)。分开测拍速、强拍位置、采样起音、成片延时。 |
 | 跟脸、字幕遮盖、贴纸或画面收尾 | 见 [分镜跟踪与字幕](references/visual-style.md)。先验连续帧，再检查全片。 |
+| 整片 coding-video 级画面（分镜/动效/艺术风格引擎/生成素材/包装） | 先 `python scripts/coding_video.py doctor`（看本机可用性）与 `recommend "<需求>"`，再读 [coding-video 引擎集成](references/coding-video-engines.md)：画面/合成走 `D:\program\videomake` 的 `video-studio` 九阶段（Flow D 鬼畜）与 Remotion / OpenFilm / lemo-opuscar / huashu-art-motion / video-shotcraft / cinematic / Manim / motion-prompt / ComfyUI；音MAD 声音、调音、梗与字幕时间轴仍用本技能。 |
 | 配音二创 | 见 [小风儿式配音](references/xiaofeng-dubbing-logic.md)。以动作与镜头安排旁白、角色、环境声、倒放或变速片段。关键台词要清楚，不必强加持续配乐或唱腔。 |
 
 ## 词：动物园梗词典与填词
@@ -71,7 +72,7 @@ python scripts/lyric_fill.py rhyme --people otto,xuandog --safe-only
 2. **校对时间。** `scripts/extract_melody.py` 提供候选音高、转音和停顿。其按比例附近找能量谷的切字仅供定位。原唱按实际唱词对齐，改词按用户文本排入目标音窗。分开保存源声区间、目标音符表和歌词显示文本。保留花腔、休止、切分和有意抢拍。严禁在 ASR 漏字/多字时用“拆最长/合最短”硬凑字数；有参考原曲时，严禁按整句时长均分每字 `dur`，须从对齐后的真实参考音频提取逐字边界与停顿。
 3. **正式调音。** `scripts/pitch_lock_tune.py --segs-json ... --notes-json ... --pitch-ref ...` 直接使用校对后的源区间。加 `--check-only` 可先验证计划，不合成音频。有旋律参考时必须传 `--pitch-ref`、`--pitch-ref-offset`、`--pitch-transpose`（可加 `--require-pitch-ref` 强拦截），并检查输出的 `ref_follow` 比例。仅在确实没有旋律参考时才按乐谱调音。逐句检查声核、辅音、F0 和气口，按绝对采样位置铺到全长干声，并用 `scripts/check_melody.py` 拿调后纯净干声对照真实参考人声验证。临时试听、局部替换与最终混音分别留档。
 4. **混音。** `scripts/otto_mad.py mix` 按人声文件长度补齐或截断伴奏，先给干声预留前奏和尾奏。保留原配乐时检查分轨串音。替换乐器时只输入新配器和选定的环境音效，避免旧旋律或原唱混回；严禁将原唱人声作为低电平铺底（ghost layer）混回干声或伴奏，重编主奏乐器不得在主唱段叠加无关旋律抢频打架。可用 `--adlib "clip.wav@12.3@0.5"` 按秒加插话。检查其与主唱的字头和尾音。
-5. **画面。** `scripts/bighead_track.py` 可做单素材基线预览。正式多镜头按镜头与人物分配贴图。`scripts/comfy_gen.py` 是可选工作流客户端。`scripts/meme_video.py` 适合歌词预览或用户明确要的随机拼贴。保留有剧情作用的动作，默认不绘制任何 AI 标识、常驻角标/横幅、歌词贴字、直白字牌或片尾免责卡。出片前须同时排查背景生成脚本、贴图/精灵脚本与主渲染脚本，清除所有非白名单文字绘制；道具须核对梗词真实语义（禁对谐音望文生义）；嵌入直播切片前必出紧裁预览图去字幕/水印/黑边；突脸特效须抬高至中上部避开底部歌词；分段重渲前先 `ffprobe` 核实既有切点并强制覆写合并视频。
+5. **画面。** 简单的跟脸/贴图/歌词预览按原有工具：`scripts/bighead_track.py` 做单素材基线预览，正式多镜头按镜头与人物分配贴图，`scripts/comfy_gen.py` 是可选工作流客户端，`scripts/meme_video.py` 适合歌词预览或用户明确要的随机拼贴。**整片 coding-video 级画面（分镜、动效、艺术风格引擎、生成素材、成片包装）不在本仓库硬写**：先跑 `python scripts/coding_video.py doctor` 看本机可用性，按 [coding-video 引擎集成](references/coding-video-engines.md) 路由到 `D:\program\videomake` 的 `video-studio` 九阶段（Flow D 鬼畜）与 Remotion / OpenFilm / lemo-opuscar / huashu-art-motion / video-shotcraft / cinematic / Manim / motion-prompt / anatomy / ComfyUI；本技能只负责音MAD 声音、调音、梗库与字幕时间轴。保留有剧情作用的动作，默认不绘制任何 AI 标识、常驻角标/横幅、歌词贴字、直白字牌或片尾免责卡。出片前须同时排查背景生成脚本、贴图/精灵脚本与主渲染脚本（含外部引擎脚本），清除所有非白名单文字绘制；道具须核对梗词真实语义（禁对谐音望文生义）；嵌入直播切片前必出紧裁预览图去字幕/水印/黑边；突脸特效须抬高至中上部避开底部歌词；分段重渲前先 `ffprobe` 核实既有切点并强制覆写合并视频。
 
 ## 验收及交付
 

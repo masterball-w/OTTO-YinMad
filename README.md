@@ -25,6 +25,7 @@
 - **自然连唱，不再「一顿一顿」**：整句 TTS 连读（禁逗号分字）+ `duration_factor` 控速 + `afftdn` 去噪（禁 `loudnorm` 抬底噪）；参考音严格筛查单人无 BGM、发声张力与音域匹配。
 - **`fa_slice.py` 强制对齐**：FunASR `fa-zh` 逐字对齐 + 辅音能量谷保护 + 去起音死静音；`post` 轻量 HPF / 去嘶声。
 - **`--tune-preset crisp / natural`**：一键启用 `--no-preserve-consonant --smart-long-hold --link-legato --glide-ms 24 --pcenter-align 40 --ref-follow-strength 0.96 --pitch-quantize 0.25 --presence-db 2.6 --vocal-drive 0.22 --level-strength 0.35 --fade-in-ms 3.0 --voiced-ap-scale 0.78`，全音节歌唱化辅音压缩 + 元音延音、字头激励、连续 F0 彩带与分频去气声；另有 `--formant-shift`、`--voiced-ap-scale` 等细调旋钮。
+- **coding-video 引擎集成**：整片画面（分镜、动效、艺术风格、素材生成、包装）不在本仓库硬写，而是接到 `D:\program\videomake` 的 coding-video 集合：`video-studio` 九阶段总控（含 Flow D 鬼畜）+ Remotion / OpenFilm / lemo-opuscar（99 风格）/ huashu-art-motion / video-shotcraft（124 镜头卡 + 卡点）/ cinematic / Manim / motion-prompt（264 具名效果）/ anatomy / ComfyUI；`scripts/coding_video.py doctor|engines|recommend|config` 负责一键诊断与路由，交接契约见 [references/coding-video-engines.md](references/coding-video-engines.md)。
 - **可验收**：`check_melody.py`（调后纯净干声 vs 真实原唱人声 F0）、`check_sync.py`、三份离线单测，以及逐字时值表、ASR 清晰度与画面文字审计清单。
 
 ---
@@ -57,13 +58,18 @@ python scripts/pitch_lock_tune.py \
 python scripts/vocal_instrument.py --list-presets
 python scripts/vocal_instrument.py --preset otto_dudu --mode lead --music music.wav --out-dir out
 
-# 5) 单测与成片检查
+# 5) coding-video 引擎诊断与路由（整片画面走 D:/program/videomake 集合）
+python scripts/coding_video.py doctor
+python scripts/coding_video.py recommend "做一支鬼畜卡点 MV，素材循环 + 逐字歌词"
+# → 再按 video-studio 九阶段 / Flow D 与 references/coding-video-engines.md 执行
+
+# 6) 单测与成片检查
 python -m unittest discover -s scripts -p "test_*.py"
 python scripts/check_melody.py
 python scripts/check_sync.py
 ```
 
-`SKILL.md` 是给 AI agent 的完整入口（含硬红线、任务分流与验收表）；`references/` 收录词典、填词、语料、语音克隆、调音参数、节奏与交付、跟脸与字幕等专题文档；`examples/` 留有 21 秒 Demo v2 的计划与 QA 记录。
+`SKILL.md` 是给 AI agent 的完整入口（含硬红线、任务分流与验收表）；`references/` 收录词典、填词、语料、语音克隆、调音参数、节奏与交付、跟脸与字幕、coding-video 引擎集成等专题文档；`examples/` 留有 21 秒 Demo v2 的计划与 QA 记录。
 
 ---
 
@@ -79,6 +85,7 @@ examples/                     # Demo v2 计划与 QA 样例
 scripts/
   meme_dict.py / lyric_fill.py / otto_mad.py
   fa_slice.py / pitch_lock_tune.py / singing.py / legato.py / vocal_instrument.py / dudu_lead.py
+  coding_video.py               # videomake coding-video 集合桥接：doctor / engines / recommend / config
   clone_voice.py / clone_corpus.py / clone_voice_*_worker.py
   extract_melody.py / bighead_track.py / comfy_gen.py / meme_video.py / lyrics_mv.py
   check_melody.py / check_sync.py / test_*.py
