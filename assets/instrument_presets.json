@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "description": "Verified zoo vocal-instrument presets (电棍 / 炫狗 / 山泥若) modeled after YTPMV multi-layer orchestration.",
+  "presets": {
+    "otto_dudu": {
+      "name": "otto_dudu",
+      "character": "电棍 (otto)",
+      "description": "电棍嘟嘟嘟伪唢呐/笛子主奏 (glottal-phase loop wavetable, ~340-450Hz)",
+      "sample": "D:/program/videomake/projects/jishazima-otto-v5/work/otto_p2.wav",
+      "fallback_samples": [
+        "assets/meme_clips/otto/愉悦送走.wav"
+      ],
+      "slices": [
+        [9.225, 9.423, 9.355],
+        [9.471, 9.566, 9.505],
+        [9.608, 9.848, 9.703]
+      ],
+      "stab_slice": [9.225, 9.423],
+      "default_mode": "lead",
+      "default_reverb": 0.16,
+      "extract_hp_hz": 220.0,
+      "f0_floor": 160.0,
+      "f0_ceil": 760.0,
+      "tone": {
+        "hp_hz": 180.0,
+        "drive": 1.25,
+        "asym": 0.16,
+        "presence_band": [1100.0, 3500.0],
+        "presence_amt": 1.40,
+        "air_amt": 0.28,
+        "bp_hz": [260.0, 6800.0],
+        "onset_scoop_st": -1.6,
+        "vibrato_st": 0.14,
+        "vibrato_hz": 5.8
+      }
+    },
+    "otto_wao": {
+      "name": "otto_wao",
+      "character": "电棍 (otto)",
+      "description": "电棍哇袄铜管感鬼叫主奏/重拍/和弦 (~250Hz)",
+      "sample": "assets/meme_clips/otto/哇袄_鬼叫素材.wav",
+      "slices": [
+        [0.18, 1.85, 0.70],
+        [2.22, 3.85, 2.80]
+      ],
+      "stab_slice": [0.18, 0.90],
+      "default_mode": "lead",
+      "default_reverb": 0.18,
+      "extract_hp_hz": 160.0,
+      "f0_floor": 120.0,
+      "f0_ceil": 650.0,
+      "tone": {
+        "hp_hz": 160.0,
+        "drive": 1.15,
+        "asym": 0.08,
+        "presence_band": [900.0, 3200.0],
+        "presence_amt": 1.10,
+        "air_amt": 0.20,
+        "bp_hz": [200.0, 6500.0],
+        "onset_scoop_st": -1.2,
+        "vibrato_st": 0.12,
+        "vibrato_hz": 5.5
+      }
+    },
+    "otto_bass": {
+      "name": "otto_bass",
+      "character": "电棍 (otto)",
+      "description": "电棍低哼降八度人声贝斯 (愉悦送走, ~150Hz -> 60-750Hz)",
+      "sample": "assets/meme_clips/otto/愉悦送走.wav",
+      "slices": [
+        [0.96, 1.80, 1.25]
+      ],
+      "stab_slice": [0.96, 1.50],
+      "default_mode": "bass",
+      "default_reverb": 0.0,
+      "extract_hp_hz": 80.0,
+      "f0_floor": 80.0,
+      "f0_ceil": 420.0,
+      "tone": {
+        "hp_hz": 55.0,
+        "lp_hz": 750.0,
+        "drive": 1.18
+      }
+    },
+    "otto_daoli": {
+      "name": "otto_daoli",
+      "character": "电棍 (otto)",
+      "description": "电棍说的道理节奏切片 (理 ~408Hz lead/arp, 说 ~315Hz stab)",
+      "sample": "assets/meme_clips/otto/说的道理_大家好啊我是说的道理.wav",
+      "slices": [
+        [3.22, 3.72, 3.38],
+        [2.36, 2.86, 2.55]
+      ],
+      "stab_slice": [2.05, 2.30],
+      "attack_end": 2.11,
+      "default_mode": "stab",
+      "default_reverb": 0.12,
+      "extract_hp_hz": 140.0,
+      "f0_floor": 140.0,
+      "f0_ceil": 720.0,
+      "tone": {
+        "hp_hz": 140.0,
+        "drive": 1.15,
+        "asym": 0.06,
+        "presence_band": [1000.0, 3400.0],
+        "presence_amt": 1.15,
+        "air_amt": 0.22,
+        "bp_hz": [180.0, 6800.0],
+        "onset_scoop_st": -0.8,
+        "vibrato_st": 0.08,
+        "vibrato_hz": 5.6
+      }
+    },
+    "otto_oxg": {
+      "name": "otto_oxg",
+      "character": "电棍 (otto)",
+      "description": "电棍欧西给干声节奏切片 (stems去BGM, 欧~219Hz / 西~306Hz / 给~220Hz)",
+      "sample": "assets/meme_clips/otto/欧西给_dry.wav",
+      "slices": [
+        [0.50, 0.72, 0.56],
+        [0.92, 1.13, 0.99]
+      ],
+      "stab_slice": [0.05, 1.14],
+      "attack_end": 0.12,
+      "default_mode": "stab",
+      "default_reverb": 0.14,
+      "extract_hp_hz": 140.0,
+      "f0_floor": 120.0,
+      "f0_ceil": 680.0,
+      "tone": {
+        "hp_hz": 130.0,
+        "drive": 1.18,
+        "asym": 0.08,
+        "presence_band": [1100.0, 3600.0],
+        "presence_amt": 1.25,
+        "air_amt": 0.25,
+        "bp_hz": [180.0, 7200.0],
+        "onset_scoop_st": -0.9,
+        "vibrato_st": 0.08,
+        "vibrato_hz": 5.8
+      }
+    },
+    "xuandog_aha": {
+      "name": "xuandog_aha",
+      "character": "炫狗 (xuandog)",
+      "description": "炫狗啊哈高音穿透主奏/重拍/十六分琶音 (哈 ~523Hz C5, 啊 ~416Hz)",
+      "sample": "assets/meme_clips/xuandog/啊哈.wav",
+      "slices": [
+        [10.42, 10.56, 10.47],
+        [10.12, 10.23, 10.16]
+      ],
+      "stab_slice": [10.10, 10.58],
+      "attack_end": 10.40,
+      "default_mode": "arp",
+      "default_reverb": 0.15,
+      "extract_hp_hz": 240.0,
+      "f0_floor": 260.0,
+      "f0_ceil": 900.0,
+      "stab_formant_shift": -0.4,
+      "tone": {
+        "hp_hz": 220.0,
+        "drive": 1.12,
+        "asym": 0.06,
+        "presence_band": [1600.0, 4600.0],
+        "presence_amt": 1.20,
+        "air_amt": 0.30,
+        "bp_hz": [280.0, 8200.0],
+        "onset_scoop_st": -0.7,
+        "vibrato_st": 0.09,
+        "vibrato_hz": 6.0,
+        "arp_decay_s": 0.085
+      }
+    },
+    "shanniruo_bin": {
+      "name": "shanniruo_bin",
+      "character": "山泥若 (shanniruo)",
+      "description": "山泥若【bin!】金属钟声pluck/重击/高频主奏 (脆b- + 稳态440-454Hz A4 ing)",
+      "sample": "assets/meme_clips/shanniruo/卧槽冰.wav",
+      "slices": [
+        [0.98, 1.50, 1.15]
+      ],
+      "stab_slice": [0.930, 1.520],
+      "attack_end": 0.975,
+      "default_mode": "pluck",
+      "default_reverb": 0.18,
+      "extract_hp_hz": 200.0,
+      "f0_floor": 260.0,
+      "f0_ceil": 780.0,
+      "stab_formant_shift": -0.3,
+      "tone": {
+        "hp_hz": 200.0,
+        "drive": 1.05,
+        "asym": 0.04,
+        "presence_band": [1800.0, 4800.0],
+        "presence_amt": 1.25,
+        "air_amt": 0.32,
+        "bp_hz": [260.0, 8800.0],
+        "onset_scoop_st": -0.5,
+        "vibrato_st": 0.06,
+        "vibrato_hz": 5.8,
+        "pluck_decay_s": 0.22
+      }
+    }
+  }
+}

@@ -1,0 +1,977 @@
+{
+ "analyzed_at": "2026-12-21",
+ "assets": [
+  {
+   "kind": "corpus",
+   "bvid": "BV1DV411q72V",
+   "title": "电棍语录 微信8.0【待补充】",
+   "uploader": "寒曦Shina",
+   "parts": 35,
+   "duration_s": 615.3,
+   "views": 914012,
+   "note": "p1-p35；164 句 ASR 行，2355 汉字；主语料库"
+  },
+  {
+   "kind": "corpus",
+   "bvid": "BV1x2GDzTE19",
+   "title": "（自用）电棍鬼叫古神语合集",
+   "uploader": "BVRZーdzxy",
+   "parts": 1,
+   "duration_s": 565.1,
+   "views": 101725,
+   "note": "鬼叫/高音样本库；p90 F0 469Hz；14.5% 帧>400Hz"
+  },
+  {
+   "kind": "corpus",
+   "bvid": "BV1834y1L7du",
+   "title": "【炸房必备】电棍鬼叫加强循环版",
+   "uploader": "玻尔布特",
+   "parts": 1,
+   "duration_s": 1499.7,
+   "views": 354732,
+   "note": "循环鬼叫，炸房/长鬼叫"
+  },
+  {
+   "kind": "corpus",
+   "bvid": "BV1et42157P3",
+   "title": "电棍otto素材合集♿",
+   "uploader": "入信のmasa桑",
+   "parts": 1,
+   "duration_s": 892.1,
+   "views": 715136,
+   "note": "大素材包"
+  },
+  {
+   "kind": "corpus",
+   "bvid": "BV1zb7hz1EJT",
+   "title": "电棍全素材（1）",
+   "uploader": "甜瓜入",
+   "parts": 1,
+   "duration_s": 961.0,
+   "views": 66583,
+   "note": "大素材包"
+  },
+  {
+   "kind": "corpus",
+   "bvid": "BV1g8vsBkEei",
+   "title": "Kards | 视频音效资源合集（3）",
+   "uploader": "梦醒桜时雨",
+   "parts": null,
+   "duration_s": null,
+   "views": 6184,
+   "note": "分 P 命名的动物园/电棍音效包（棍母/说的道理/韭菜盒子/队友呢/凤鸣/铸币吧/龙哥就是龙…）"
+  },
+  {
+   "kind": "tutorial",
+   "bvid": "BV1Bu411V7BF",
+   "title": "【制冰速成班】一秒钟学会调音：麦乐迪篇（内含电棍麦乐迪用音源语音包）",
+   "uploader": "肘击王结城友奈",
+   "duration_s": 635.05,
+   "views": 164840,
+   "note": "Melodyne 调音 + 电棍音源包"
+  },
+  {
+   "kind": "tutorial",
+   "bvid": "BV1qK411U7Lj",
+   "title": "【必剪摆烂调音教程】如何制作《电棍：废的》？",
+   "uploader": "ktbfd",
+   "duration_s": 239.884,
+   "views": 78009,
+   "note": "手机/必剪调音"
+  },
+  {
+   "kind": "tutorial",
+   "bvid": "BV1ox411c7xV",
+   "title": "【入门向】鬼畜（音MAD）制作教程",
+   "uploader": "H娘",
+   "duration_s": 905.639,
+   "views": 261296,
+   "note": "VEGAS 入门"
+  },
+  {
+   "kind": "tutorial",
+   "bvid": "BV1v5411Q7LH",
+   "title": "【音MAD教程入门篇】给萌新的零基础音MAD教学！",
+   "uploader": "NOVA音MAD社",
+   "duration_s": null,
+   "views": 251471,
+   "note": "多 P 系统教程"
+  },
+  {
+   "kind": "tool",
+   "bvid": "BV1DfF6eREdg",
+   "title": "♿一个可以CCB的电棍鬼叫生成网站（有硅胶）♿",
+   "uploader": "FNAF3弹簧陷阱",
+   "duration_s": 471.473,
+   "views": 19596,
+   "note": "活字印刷术在线版 ottohzys.wzq02.top；GitHub DSP-8192/HUOZI_web；参数 text/inYsddMode/norm/reverse/speedMult/pitchMult"
+  },
+  {
+   "kind": "voice_clone",
+   "bvid": "BV1eV411F7jo",
+   "title": "停止分享-【AI电棍】在线一键语音生成♿",
+   "uploader": "Xz乔希",
+   "duration_s": 102.91,
+   "views": 560962,
+   "note": "2023；在线一键 AI 电棍语音生成，现已停止分享；说明“每次生成不同，可调参数，想要更好效果自己训练，遵守法规不要滥用”"
+  },
+  {
+   "kind": "voice_clone",
+   "bvid": "BV1pb4y1V71g",
+   "title": "停止分享-【AI电棍2.0】在线一键语音生成♿",
+   "uploader": "Xz乔希",
+   "duration_s": 133.421,
+   "views": 48664,
+   "note": "2.0 支持中日英/自动识别；口播称数据集已上传 HuggingFace 供自行训练、推荐本地推理；已停止分享"
+  },
+  {
+   "kind": "visual_ref",
+   "bvid": "BV1RVaye9ETX",
+   "title": "【电棍素材】海绵宝宝小风儿片段重置 三则",
+   "uploader": "逢封fn_eg",
+   "duration_s": 112.149,
+   "views": 63070,
+   "note": "动物世界/自然大观走廊：狒狒纪录片+电棍脸大头贴、CCTV/竖排标题/绿幕抠像；meme video 风格参考"
+  },
+  {
+   "kind": "visual_ref",
+   "bvid": "BV1M7411d7NT",
+   "title": "【吉吉国饶舌大乱斗】犹如幻翳VS海绵宝宝小风儿",
+   "uploader": "卦者那啥子靈風",
+   "duration_s": 110.899,
+   "views": 1250715,
+   "note": "黑色人形剪影+真人/大头抠图、粗体字幕、快切背景"
+  },
+  {
+   "kind": "visual_ref",
+   "bvid": "BV1eC411t7KJ",
+   "title": "【吉吉国名人堂特别篇】海绵宝宝小风儿：风把古神给召唤 欧内手好汉",
+   "uploader": "瑾风儿",
+   "duration_s": 314.629,
+   "views": 85834,
+   "note": "小风儿人物介绍/梗来源"
+  }
+ ],
+ "works": [
+  {
+   "bvid": "BV1cr4y1F7kh",
+   "title": "电棍：国玉的战争",
+   "uploader": "_Karasu_",
+   "duration_s": 90.261,
+   "views": 19724076,
+   "upload_date": "20201215",
+   "tags": [
+    "发现《僕の戦争》",
+    "电棍",
+    "鬼畜调教",
+    "英雄联盟",
+    "自制",
+    "动漫歌曲",
+    "Otto",
+    "吉吉国王",
+    "打卡挑战"
+   ],
+   "original_song": "僕の戦争",
+   "original_not_used": false,
+   "description": ""
+  },
+  {
+   "bvid": "BV1vK4y1p7F5_p1",
+   "title": "电棍：向♿奔去(修复版) p01 音频替换",
+   "uploader": "DJRicher",
+   "duration_s": 121.068,
+   "views": 13170866,
+   "upload_date": "20210204",
+   "tags": [
+    "发现《夜に駆ける》",
+    "电子竞技",
+    "搞笑",
+    "鬼畜调教",
+    "英雄联盟",
+    "蜜汁带感",
+    "电棍",
+    "OTTO",
+    "吉吉国王"
+   ],
+   "original_song": "夜に駆ける",
+   "original_not_used": false,
+   "description": "原作@_Karasu_ \n拙劣的模仿 歌词有修改"
+  },
+  {
+   "bvid": "BV1WV411H7hg",
+   "title": "电棍：喜羊羊与鼻三狼",
+   "uploader": "_Karasu_",
+   "duration_s": 94.143,
+   "views": 2021437,
+   "upload_date": "20210411",
+   "tags": [
+    "发现《别看我只是一只羊》",
+    "电棍",
+    "电子竞技",
+    "LOL",
+    "鬼畜调教",
+    "OTTO"
+   ],
+   "original_song": "别看我只是一只羊",
+   "original_not_used": false,
+   "description": ""
+  },
+  {
+   "bvid": "BV1oM411D7bp",
+   "title": "♿电棍：the EmpErroR♿",
+   "uploader": "瞬鸽鸽",
+   "duration_s": 126.016,
+   "views": 1624366,
+   "upload_date": "20231103",
+   "tags": [
+    "发现《the EmpErroR》",
+    "MV",
+    "舞萌",
+    "动物园",
+    "音游",
+    "音mad",
+    "the EmpErroR",
+    "电棍",
+    "maimai",
+    "炫神",
+    "otto"
+   ],
+   "original_song": "the EmpErroR",
+   "original_not_used": false,
+   "description": "bgm：the EmpErroR —— sasakure.‌UK (皇帝/电磁脉冲错误)\n认真一作 若播放可观 后续出plus版 修复 韭菜盒子模型不够像 等问题\n\n2026.6.23 修复了韭菜盒子形态 以及中间段字幕 增加对照"
+  },
+  {
+   "bvid": "BV1um4y1S7Ee",
+   "title": "♿电棍：谁手",
+   "uploader": "不会大魔王w",
+   "duration_s": 106.346,
+   "views": 1268983,
+   "upload_date": "20220120",
+   "tags": [
+    "发现《水手》",
+    "LOL",
+    "电子竞技",
+    "英雄联盟",
+    "动物园",
+    "猪猪",
+    "OTTO",
+    "电棍",
+    "水手",
+    "炫神",
+    "吉吉国"
+   ],
+   "original_song": "水手",
+   "original_not_used": false,
+   "description": "谁手？欧内的手  ！！！！"
+  },
+  {
+   "bvid": "BV1NY4y1t7GX",
+   "title": "电棍：狂浪",
+   "uploader": "_Karasu_",
+   "duration_s": 120.917,
+   "views": 826942,
+   "upload_date": "20220514",
+   "tags": [
+    "发现《狂浪》",
+    "鬼畜调教",
+    "鬼畜素材",
+    "搞笑",
+    "OTTO",
+    "电棍",
+    "蜜汁带感"
+   ],
+   "original_song": "狂浪",
+   "original_not_used": false,
+   "description": "-"
+  },
+  {
+   "bvid": "BV1rP4111717",
+   "title": "电棍：叫魂♿",
+   "uploader": "得得Derb朔",
+   "duration_s": 246.1,
+   "views": 758401,
+   "upload_date": "20230510",
+   "tags": [
+    "发现《叫魂》",
+    "说的道理",
+    "山泥若",
+    "电棍",
+    "炫神",
+    "叫魂",
+    "炫狗",
+    "吉吉国王",
+    "otto",
+    "吉吉国",
+    "电棍otto"
+   ],
+   "original_song": "叫魂",
+   "original_not_used": false,
+   "description": "原曲：《叫魂》刘森\n叫魂就像打游戏喷队友，喷了没用，没用也要喷。"
+  },
+  {
+   "bvid": "BV1cC4y1g7uL",
+   "title": "【电棍otto】说的道理（正放+倒放）",
+   "uploader": "孔子XB仙贝",
+   "duration_s": 75.232,
+   "views": 672465,
+   "upload_date": "20231218",
+   "tags": [
+    "发现《浮夸》",
+    "鬼畜",
+    "哇袄",
+    "说的道理",
+    "电棍",
+    "otto",
+    "电棍otto",
+    "必剪创作"
+   ],
+   "original_song": "浮夸",
+   "original_not_used": false,
+   "description": "-"
+  },
+  {
+   "bvid": "BV1QY4y1G7cb",
+   "title": "电棍：下雨天♿♿",
+   "uploader": "FreshToast新鲜吐司",
+   "duration_s": 125.205,
+   "views": 631433,
+   "upload_date": "20220611",
+   "tags": [
+    "鬼畜调教",
+    "江南",
+    "英雄联盟",
+    "下雨天",
+    "电棍",
+    "otto",
+    "致命节奏"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": "你们好"
+  },
+  {
+   "bvid": "BV1SFRhY1EPR",
+   "title": "《In The 饿》",
+   "uploader": "KurumiのZaphkiel",
+   "duration_s": 90.888,
+   "views": 542082,
+   "upload_date": "20250309",
+   "tags": [
+    "发现《In the End》",
+    "你是真饿了",
+    "鬼畜",
+    "调音",
+    "KD保卫战",
+    "请输入文本",
+    "饿就吃饭",
+    "抽象",
+    "和平精英",
+    "和平暖暖"
+   ],
+   "original_song": "In the End",
+   "original_not_used": false,
+   "description": "第一次调音"
+  },
+  {
+   "bvid": "BV1Zu411D7N5",
+   "title": "电棍：癌症情歌",
+   "uploader": "_Karasu_",
+   "duration_s": 116.735,
+   "views": 434186,
+   "upload_date": "20220305",
+   "tags": [
+    "发现《单身情歌》",
+    "鬼畜调教",
+    "电棍",
+    "otto"
+   ],
+   "original_song": "单身情歌",
+   "original_not_used": false,
+   "description": ""
+  },
+  {
+   "bvid": "BV17d4y1D7PN",
+   "title": "电棍:癌症转移♿",
+   "uploader": "HomasWSC",
+   "duration_s": 189.077,
+   "views": 360410,
+   "upload_date": "20220726",
+   "tags": [
+    "发现《爱情转移》",
+    "电子竞技",
+    "人力VOCALOID",
+    "鬼畜",
+    "英雄联盟",
+    "说的道理",
+    "米诺高分少女",
+    "电棍",
+    "爱情转移",
+    "稳健棍",
+    "OTTO",
+    "米诺"
+   ],
+   "original_song": "爱情转移",
+   "original_not_used": false,
+   "description": "。"
+  },
+  {
+   "bvid": "BV1vU4y1s76T",
+   "title": "电棍：国玉的战争 （无伴奏纯真版）",
+   "uploader": "_Qubc",
+   "duration_s": 90.453,
+   "views": 209387,
+   "upload_date": "20210128",
+   "tags": [
+    "音乐",
+    "英雄联盟",
+    "搞笑",
+    "进击的巨人",
+    "k老师",
+    "OTTO",
+    "古神",
+    "电棍"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": "本家：BV1cr4y1F7kh\nwho win？"
+  },
+  {
+   "bvid": "BV1LmBLYrEvq",
+   "title": "【棍音オト】♿️呃罗死！方块/ottoris♿️",
+   "uploader": "不入蓝光不改名",
+   "duration_s": 64.087,
+   "views": 185599,
+   "upload_date": "20241214",
+   "tags": [
+    "发现《テトリス》",
+    "Vsinger创作激励计划",
+    "搞笑",
+    "鬼畜",
+    "人力VOCALOID",
+    "音MAD",
+    "第5回中华特有音mad晒",
+    "电棍",
+    "テトリス",
+    "重音teto",
+    "Vsinger创作激励计划2024冬季物语"
+   ],
+   "original_song": "テトリス",
+   "original_not_used": false,
+   "description": "本家：BV1GADYYmEnd\n感谢@滨冰_hama   画的曲绘 啊这个好可爱鸭\n感谢@音板神子  我爹做的rap 我喜欢你\n\n反对ltp"
+  },
+  {
+   "bvid": "BV1uH4y1A75J",
+   "title": "【音MAD】ゴー・トゥ・败战国",
+   "uploader": "万豪顿局麻里奈段",
+   "duration_s": 105.696,
+   "views": 155225,
+   "upload_date": "20240715",
+   "tags": [
+    "日语",
+    "音MAD",
+    "ゴー・トゥ・大都会",
+    "战败日本",
+    "讽刺"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": "n站【音MAD】ゴー・トゥ・敗戦国\n投稿者、月見\n元url https://youtu.be/rNpkAshFoqQ?si=IV9UGURTy-LMT0kG"
+  },
+  {
+   "bvid": "BV1bM4m1y7NY",
+   "title": "电棍：♿️QZKago Requiem♿️",
+   "uploader": "默雪SilentSnow",
+   "duration_s": 137.647,
+   "views": 102131,
+   "upload_date": "20240719",
+   "tags": [
+    "发现《QZKago Requiem (Rehearsal)》",
+    "鬼畜调教",
+    "舞萌",
+    "音游",
+    "稳健棍",
+    "电棍",
+    "山泥若",
+    "maimai",
+    "炫神",
+    "otto",
+    "Phigros"
+   ],
+   "original_song": "QZKago Requiem (Rehearsal)",
+   "original_not_used": false,
+   "description": "-"
+  },
+  {
+   "bvid": "BV1ZBsc6aEfc",
+   "title": "电棍：废废已废废",
+   "uploader": "_Karasu_",
+   "duration_s": 66.385,
+   "views": 73196,
+   "upload_date": "20261116",
+   "tags": [
+    "鬼畜",
+    "鬼畜调教",
+    "电棍"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": ""
+  },
+  {
+   "bvid": "BV169yNz2E9E",
+   "title": "电棍：♿酒鬼女神的棍子♿",
+   "uploader": "我叫小白李",
+   "duration_s": 110.1,
+   "views": 67666,
+   "upload_date": "20261212",
+   "tags": [
+    "鬼畜星探企划",
+    "人力VOCALOID",
+    "鬼畜素材",
+    "鬼畜",
+    "说的道理",
+    "酒鬼女神",
+    "梵醺儿",
+    "酒诡",
+    "电棍"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": "本家：BV1JJytzuE1f\n无字幕素材：BV1Uy1szEEYG\n还是那句话：多支持本家，多看简介，远离傻叉\n侵删"
+  },
+  {
+   "bvid": "BV1W8CRzWED1_p1",
+   "title": "6.3Astra复刻♿国玉的战争♿ p01 国玉的战争",
+   "uploader": "帽帽吕",
+   "duration_s": 90.279,
+   "views": 56053,
+   "upload_date": "20261214",
+   "tags": [
+    "发现《僕の戦争》",
+    "国玉的战争",
+    "电棍",
+    "karasu",
+    "otto"
+   ],
+   "original_song": "僕の戦争",
+   "original_not_used": false,
+   "description": "开通g顺t会员后收到的u盘，打开里面有个视频，给大伙看看。\nP2工程演示"
+  },
+  {
+   "bvid": "BV1RFssejEQz",
+   "title": "♿电棍：《GTA4》♿",
+   "uploader": "ShenXian9",
+   "duration_s": 172.97,
+   "views": 51677,
+   "upload_date": "20240827",
+   "tags": [
+    "发现《Soviet Connection》",
+    "鬼畜调教",
+    "GTA",
+    "搞笑",
+    "GTA4",
+    "自制",
+    "山泥若",
+    "电棍",
+    "Soviet Connection",
+    "炫神",
+    "otto"
+   ],
+   "original_song": "Soviet Connection",
+   "original_not_used": false,
+   "description": ""
+  },
+  {
+   "bvid": "BV1aK411B7ps",
+   "title": "揭露Karasu真实调音水平 1小时拙劣模仿K老师名作国玉的战争",
+   "uploader": "心白-HW",
+   "duration_s": 90.305,
+   "views": 42376,
+   "upload_date": "20221227",
+   "tags": [
+    "发现《僕の戦争》",
+    "国玉的战争",
+    "电棍",
+    "karasu",
+    "otto"
+   ],
+   "original_song": "僕の戦争",
+   "original_not_used": false,
+   "description": "灵光一现"
+  },
+  {
+   "bvid": "BV1Kb4y1s75W_p1",
+   "title": "电棍：废的 p01 填词版 - Faded",
+   "uploader": "ktbfd",
+   "duration_s": 100.008,
+   "views": 30637,
+   "upload_date": "20220312",
+   "tags": [
+    "发现《Faded》",
+    "自制",
+    "人力VOCALOID",
+    "鬼畜调教",
+    "抽象",
+    "OTTO",
+    "电棍",
+    "打卡挑战",
+    "必剪创作"
+   ],
+   "original_song": "Faded",
+   "original_not_used": false,
+   "description": "2016年，来自挪威卑尔根年仅18岁的天才DJ——Alan Otto发布了此曲，一时间轰动全球，登上32国iTunes冠军、Shazam百大全球榜冠军，荣入Spotify全球榜top10，播放超7亿。Alan Otto向世界展示着他的音乐力量。\n//\nAlan Walker ft. Iselin Solheim - Faded (KantBeFound &quot;Otto Sound&quot; Remix)\n\n调音：KantBeFound\n\n调音软件：必剪\n\npv：搬的mv\n\n#KantBeFound 2022"
+  },
+  {
+   "bvid": "BV13541197aE",
+   "title": "电棍：♿️The Emperror♿️",
+   "uploader": "默雪SilentSnow",
+   "duration_s": 128.824,
+   "views": 23456,
+   "upload_date": "20220527",
+   "tags": [
+    "鬼畜调教",
+    "洗脑循环",
+    "音游",
+    "OTTO",
+    "山泥若",
+    "蜜汁带感",
+    "maimai"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": "低技术力，烂死了\n刚开始做音骂的时候计划中的第二作，但当时技术力实在太低不敢发，现在有了做的资本又错过了良机，也真是挺不好说的\n说起来这好像是第三个猴皇帝了吧（\n（照搬未完成版简介）"
+  },
+  {
+   "bvid": "BV18De36qEz4",
+   "title": "电棍：夜枕鞍山",
+   "uploader": "ccpu0",
+   "duration_s": 158.293,
+   "views": 16219,
+   "upload_date": "20260918",
+   "tags": [
+    "发现《夜枕青山》",
+    "鬼畜",
+    "UTAU",
+    "音MAD",
+    "夜枕青山",
+    "哦对了飞把分钱干飞马干的飞马笑哈哈飞把分",
+    "电棍",
+    "otto",
+    "刘森"
+   ],
+   "original_song": "夜枕青山",
+   "original_not_used": false,
+   "description": "一直想做一次电棍的刘森，对得老师拙劣的模仿罢了\n因为想做很多首但感觉没时间，所以尝试混了一下曲子\n——————\n原曲：BV1rniqBcEXK BV14y411h7DZ BV1gD421V7f3\n先驱：BV1Ah6SB2EWT BV1Ug8r6rEco\n温情段取自此版：BV1KC4y1g7qK\n电棍音源来自：@AT-15A 老师\n和声用了新葛平utau音源和SV的永夜minus\n使用了诸多站内素材，侵删；此外感谢各位录男的素材\n——————\n军训的休憩时间听到教官用小蜜蜂放了夜枕青山，于是想起来自己暑期做的这首还没整pv，遂直接摆了速做出来得以在中秋节前整好\n另外棍g又被绿了，令人电脑修起，笑"
+  },
+  {
+   "bvid": "BV12Q4y1o7N1",
+   "title": "电棍：棍老师的铸币教室",
+   "uploader": "机关泰坦滑稽师",
+   "duration_s": 143.7,
+   "views": 7442,
+   "upload_date": "20210519",
+   "tags": [
+    "东方PROJECT",
+    "东方",
+    "OTTO",
+    "电棍",
+    "炫神",
+    "打卡挑战"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": "借物表BV19z4y1R7tF  BV1ay4y1y74d  BV1D4411Z7Lx BV1L5411e7fr BV1aT4y1G7rK BV1W4411B78V\r\n下个OTTO鬼畜搞不好堪比K老师，因为哪位可是喝大了的机老师"
+  },
+  {
+   "bvid": "BV1RQyQzeEFA",
+   "title": "电棍：ULTRA SYNERGY MATRIX（补档）",
+   "uploader": "clg车轮滚滚",
+   "duration_s": 125.367,
+   "views": 3744,
+   "upload_date": "20261123",
+   "tags": [
+    "发现《 ULTRA SYNERGY MATRIX》",
+    "帅哥",
+    "鬼畜",
+    "可爱",
+    "音MAD",
+    "蜜汁带感",
+    "电棍",
+    "补档",
+    "炫神",
+    "otto"
+   ],
+   "original_song": " ULTRA SYNERGY MATRIX",
+   "original_not_used": false,
+   "description": "-"
+  },
+  {
+   "bvid": "BV1Mg411v7Zx",
+   "title": "♿OTTO SHUNE♿",
+   "uploader": "怪人砕倞",
+   "duration_s": 34.411,
+   "views": 2841,
+   "upload_date": "20221002",
+   "tags": [
+    "鬼畜星探企划",
+    "鬼畜",
+    "RED ZONE",
+    "音MAD",
+    "RED SHUNE",
+    "山泥若",
+    "OTTO",
+    "电棍",
+    "炫神",
+    "年仅三岁的国王"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": "PV有点拉了，音频是按照六曰一的RZ教程做的，一直很像做的一个作品终于做出来了"
+  },
+  {
+   "bvid": "BV1MuUVzsEPo",
+   "title": "电棍：过去来来来来的人♿（全弹幕补档）",
+   "uploader": "猫猫痕",
+   "duration_s": 206.016,
+   "views": 2333,
+   "upload_date": "20261219",
+   "tags": [
+    "发现《过去来的人》",
+    "鬼畜",
+    "英雄联盟",
+    "摇滚",
+    "华北浪革",
+    "电棍",
+    "otto"
+   ],
+   "original_song": "过去来的人",
+   "original_not_used": false,
+   "description": "【电棍：过去来来来来的人♿（电棍版伴奏）-哔哩哔哩】 https://b23.tv/dMAcoqy\n原作者得得derb朔，已征得原作者同意"
+  },
+  {
+   "bvid": "BV1gN4y1e7yk",
+   "title": "帅！otto！",
+   "uploader": "冰鸠さくの",
+   "duration_s": 29.439,
+   "views": 1919,
+   "upload_date": "20231204",
+   "tags": [
+    "洗脑循环",
+    "RED ZONE",
+    "鬼畜",
+    "音mad",
+    "电棍",
+    "otto",
+    "DESIRE ZONE"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": "没活了瞎整的 别看"
+  },
+  {
+   "bvid": "BV1LZnj6cEXi",
+   "title": "电棍：Graze the Roof(原曲不使用)",
+   "uploader": "法兰绒999",
+   "duration_s": 211.719,
+   "views": 1127,
+   "upload_date": "20261018",
+   "tags": [
+    "发现《Graze the Roof》",
+    "鬼畜",
+    "PVZ",
+    "音MAD",
+    "凤鸣",
+    "电棍",
+    "otto"
+   ],
+   "original_song": "Graze the Roof",
+   "original_not_used": true,
+   "description": "PV依旧摆的，这个其实做的比上一个早得多，但我觉得这个更好听一点"
+  },
+  {
+   "bvid": "BV1XSUMzDEsv",
+   "title": "（补档）名为侯国玉",
+   "uploader": "秋冥山星辰",
+   "duration_s": 44.577,
+   "views": 634,
+   "upload_date": "20261215",
+   "tags": [
+    "发现《C U Again》",
+    "2026英雄联盟年终盘点",
+    "鬼畜",
+    "LOL",
+    "英雄联盟",
+    "娱乐",
+    "主播",
+    "侯国玉",
+    "电棍otto",
+    "必剪创作"
+   ],
+   "original_song": "C U Again",
+   "original_not_used": false,
+   "description": "神作怎么只能有一个补档呢？\n我也来补一个"
+  },
+  {
+   "bvid": "BV1PxU7zFESZ",
+   "title": "【东方风电气棍】高傲...死!!而尊尼获加的士富山本国玉",
+   "uploader": "黑柏awa",
+   "duration_s": 248.941,
+   "views": 524,
+   "upload_date": "20261219",
+   "tags": [
+    "鬼畜",
+    "动物园",
+    "搞笑",
+    "音MAD",
+    "YTPMV",
+    "说的道理",
+    "稳健棍",
+    "电棍",
+    "东方Project",
+    "炫狗"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": "Maspect BV1BeySBEEkF\n找要素太难了"
+  },
+  {
+   "bvid": "BV1uvm2zQEtu",
+   "title": "【astra6.3】【电棍音MAD】以上，是从吉吉国第n号观测站发回的。",
+   "uploader": "巧克力沙丁鱼",
+   "duration_s": 152.81,
+   "views": 446,
+   "upload_date": "20261216",
+   "tags": [
+    "鬼畜",
+    "音MAD",
+    "OTTO",
+    "电棍",
+    "Remix",
+    "电棍音MAD"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": "原曲：以上、n番観測地からお届けしました。／たのしいパソコン教室\n作曲：佐藤乃子\nhttps://youtu.be/QNu7oa9b5Qw\n\n本作参考版本：ナースロボ_タイプT\nhttps://youtu.be/ka-213oAMvY"
+  },
+  {
+   "bvid": "BV14VULz8Ena",
+   "title": "【电棍mad/酒鬼女神の酒诡】韭菜盒子的OTTO",
+   "uploader": "小蒋-XJAkers",
+   "duration_s": 47.689,
+   "views": 411,
+   "upload_date": "20261219",
+   "tags": [
+    "发现《DEMON'S SHOT (feat. DEMONDICE)》",
+    "鬼畜",
+    "音MAD",
+    "酒鬼女神の酒诡",
+    "电棍",
+    "电棍otto",
+    "必剪创作",
+    "Demon'sShot"
+   ],
+   "original_song": "DEMON'S SHOT (feat. DEMONDICE)",
+   "original_not_used": false,
+   "description": "看情况制作完整版\n使用软件\nFL STUDIO\n必剪\n原曲\nhttps://b23.tv/We67xcF\nMV\nhttps://b23.tv/MWve73q"
+  },
+  {
+   "bvid": "BV19uU9z1E89",
+   "title": "♿️电棍：Highway to f8fq♿️（原曲不使用）",
+   "uploader": "十米尤娜琪",
+   "duration_s": 209.0,
+   "views": 403,
+   "upload_date": "20261220",
+   "tags": [
+    "发现《Highway To Hell》",
+    "鬼畜星探企划",
+    "鬼畜",
+    "AC/DC",
+    "ACDC",
+    "电棍",
+    "张顺飞",
+    "Highway to Hell",
+    "karasu"
+   ],
+   "original_song": "Highway To Hell",
+   "original_not_used": true,
+   "description": "只是没人要~~~"
+  },
+  {
+   "bvid": "BV1VVUHz9EMa",
+   "title": "shadows of otto",
+   "uploader": "subway2010",
+   "duration_s": 278.666,
+   "views": 402,
+   "upload_date": "20261220",
+   "tags": [
+    "发现《shadows of cats》",
+    "音mad",
+    "Camellia",
+    "shadows of cats",
+    "影猫",
+    "山茶花",
+    "电棍"
+   ],
+   "original_song": "shadows of cats",
+   "original_not_used": false,
+   "description": "TURN ON THE BASS！！！"
+  },
+  {
+   "bvid": "BV1xLsQ6nEYs",
+   "title": "♿️电棍：take my hand♿️",
+   "uploader": "氨基不是酸",
+   "duration_s": 245.738,
+   "views": 399,
+   "upload_date": "20261118",
+   "tags": [
+    "鬼畜",
+    "音MAD",
+    "音乐选集",
+    "电棍",
+    "otto"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": "阐述你的美\nMIDI https://www.midishow.com/midi/take-me-hand-midi-download-177149"
+  },
+  {
+   "bvid": "BV1AeUHzgE6B",
+   "title": "A December Otto",
+   "uploader": "苯baka",
+   "duration_s": 119.2,
+   "views": 238,
+   "upload_date": "20261220",
+   "tags": [
+    "YTPMV",
+    "音mad",
+    "kwyst",
+    "电棍"
+   ],
+   "original_song": null,
+   "original_not_used": false,
+   "description": "pv抄袭自：BV1SdCXzoEtg\n太好听了所以做了一个，做着玩的。"
+  },
+  {
+   "bvid": "BV1GBUozWEdk",
+   "title": "电棍：♿️冷崩成熟时♿️",
+   "uploader": "小熊猫老师_",
+   "duration_s": 272.695,
+   "views": 79,
+   "upload_date": "20261221",
+   "tags": [
+    "发现《葡萄成熟时》",
+    "LIVE",
+    "动物园",
+    "说的道理",
+    "弗雷尔卓德民谣",
+    "华语现场",
+    "炫神",
+    "otto"
+   ],
+   "original_song": "葡萄成熟时",
+   "original_not_used": false,
+   "description": "鞍山葡萄成熟时"
+  }
+ ],
+ "updated": "2026-12-21 v2 iter (clarity + expressiveness + big-head video)"
+}

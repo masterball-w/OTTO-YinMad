@@ -1,0 +1,877 @@
+{
+ "version": 1,
+ "created": "2026-12-23",
+ "root": "assets/meme_clips",
+ "clip_count": 52,
+ "note": "按内容命名；每个切片同时有 mp4 与 wav；source_bv 为公开二创/录播切片来源，具体起止为裁剪区间（秒）。",
+ "clips": [
+  {
+   "key": "otto_daoli_intro",
+   "person": "otto",
+   "name": "说的道理_大家好啊我是说的道理",
+   "mp4": "assets/meme_clips/otto/说的道理_大家好啊我是说的道理.mp4",
+   "wav": "assets/meme_clips/otto/说的道理_大家好啊我是说的道理.wav",
+   "source_bv": "BV1JB4y1s7Dk",
+   "source_start": 0.0,
+   "source_end": 5.95,
+   "duration_s": 5.95,
+   "note": "原视频开场白",
+   "entries": [
+    "otto-shuodedaoli"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_ouxigei",
+   "person": "otto",
+   "name": "欧西给_宝贝主题曲片段",
+   "mp4": "assets/meme_clips/otto/欧西给_宝贝主题曲片段.mp4",
+   "wav": "assets/meme_clips/otto/欧西给_宝贝主题曲片段.wav",
+   "source_bv": "BV1Ng4y1i7uZ",
+   "source_start": 64.0,
+   "source_end": 72.5,
+   "duration_s": 8.5,
+   "note": "二创名曲中“欧西给”反复段",
+   "entries": [
+    "otto-ouxi-gei"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_aolianfei",
+   "person": "otto",
+   "name": "奥利安费_原声还原",
+   "mp4": "assets/meme_clips/otto/奥利安费_原声还原.mp4",
+   "wav": "assets/meme_clips/otto/奥利安费_原声还原.wav",
+   "source_bv": "BV17v4116781",
+   "source_start": 0.0,
+   "source_end": 15.0,
+   "duration_s": 15.0,
+   "note": "倒放“别追了”的还原演示",
+   "entries": [
+    "otto-ao-li-an-fei"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_gushen_6s",
+   "person": "otto",
+   "name": "古神语_六秒八句",
+   "mp4": "assets/meme_clips/otto/古神语_六秒八句.mp4",
+   "wav": "assets/meme_clips/otto/古神语_六秒八句.wav",
+   "source_bv": "BV15K4y1v7cj",
+   "source_start": 0.0,
+   "source_end": 14.2,
+   "duration_s": 14.2,
+   "note": "快速念出多句古神语",
+   "entries": [
+    "otto-ounei-shou",
+    "otto-ao-li-an-fei",
+    "otto-all-in"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_ounei",
+   "person": "otto",
+   "name": "欧内的手好汉_导演剪辑版",
+   "mp4": "assets/meme_clips/otto/欧内的手好汉_导演剪辑版.mp4",
+   "wav": "assets/meme_clips/otto/欧内的手好汉_导演剪辑版.wav",
+   "source_bv": "BV1Cg41167Jv",
+   "source_start": 0.0,
+   "source_end": 12.3,
+   "duration_s": 12.3,
+   "note": "欧内的手，好汉",
+   "entries": [
+    "otto-ounei-shou"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_gushen_origin",
+   "person": "otto",
+   "name": "古神语起源_倒放片头",
+   "mp4": "assets/meme_clips/otto/古神语起源_倒放片头.mp4",
+   "wav": "assets/meme_clips/otto/古神语起源_倒放片头.wav",
+   "source_bv": "BV1F9Y3eVEDG",
+   "source_start": 0.0,
+   "source_end": 15.0,
+   "duration_s": 15.0,
+   "note": "2019-12-29 小风儿片头倒放起源",
+   "entries": [
+    "otto-ouxi-gei"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_allin",
+   "person": "otto",
+   "name": "all_in_突然allin你",
+   "mp4": "assets/meme_clips/otto/all_in_突然allin你.mp4",
+   "wav": "assets/meme_clips/otto/all_in_突然allin你.wav",
+   "source_bv": "BV1fG41157o8",
+   "source_start": 36.0,
+   "source_end": 44.5,
+   "duration_s": 8.5,
+   "note": "翻唱中“像好汉似的跳到背后突然all in你”",
+   "entries": [
+    "otto-all-in"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_halilu",
+   "person": "otto",
+   "name": "哈利路大旋风_二创名场面",
+   "mp4": "assets/meme_clips/otto/哈利路大旋风_二创名场面.mp4",
+   "wav": "assets/meme_clips/otto/哈利路大旋风_二创名场面.wav",
+   "source_bv": "BV1SB4y147iA",
+   "source_start": 0.0,
+   "source_end": 14.0,
+   "duration_s": 14.0,
+   "note": "五杀被抢倒放梗的二创名场面",
+   "entries": [
+    "otto-penta",
+    "otto-halilu"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_wao",
+   "person": "otto",
+   "name": "哇袄_鬼叫素材",
+   "mp4": "assets/meme_clips/otto/哇袄_鬼叫素材.mp4",
+   "wav": "assets/meme_clips/otto/哇袄_鬼叫素材.wav",
+   "source_bv": "BV1WC4y1S76A",
+   "source_start": 0.0,
+   "source_end": 5.0,
+   "duration_s": 5.0,
+   "note": "哇袄鬼叫无水印",
+   "entries": [
+    "otto-wao"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_wocaoxuangou",
+   "person": "otto",
+   "name": "卧槽炫狗",
+   "mp4": "assets/meme_clips/otto/卧槽炫狗.mp4",
+   "wav": "assets/meme_clips/otto/卧槽炫狗.wav",
+   "source_bv": "BV1Lr4y1y73V",
+   "source_start": 1065.0,
+   "source_end": 1074.0,
+   "duration_s": 9.0,
+   "note": "2018年直播“卧槽，炫狗”原声",
+   "entries": [
+    "otto-wocaoxuangou"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_zunnihuojia",
+   "person": "otto",
+   "name": "尊尼获加臭JB杠精",
+   "mp4": "assets/meme_clips/otto/尊尼获加臭JB杠精.mp4",
+   "wav": "assets/meme_clips/otto/尊尼获加臭JB杠精.wav",
+   "source_bv": "BV1Lr4y1y73V",
+   "source_start": 520.5,
+   "source_end": 534.5,
+   "duration_s": 14.0,
+   "note": "2017年与观众尊尼获加对线",
+   "entries": [
+    "otto-zunni-jia",
+    "otto-chou-jiba"
+   ],
+   "sensitivity": [
+    "vulgar"
+   ]
+  },
+  {
+   "key": "otto_zunnihuojia_talk",
+   "person": "otto",
+   "name": "尊尼获加回忆录_聊抬杠往事",
+   "mp4": "assets/meme_clips/otto/尊尼获加回忆录_聊抬杠往事.mp4",
+   "wav": "assets/meme_clips/otto/尊尼获加回忆录_聊抬杠往事.wav",
+   "source_bv": "BV15Z421S7C7",
+   "source_start": 16.8,
+   "source_end": 34.0,
+   "duration_s": 17.2,
+   "note": "电棍回忆“尊尼获加”ID抬杠事件",
+   "entries": [
+    "otto-zunni-jia"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_wojuede",
+   "person": "otto",
+   "name": "我觉得我是_你是职业选手吗",
+   "mp4": "assets/meme_clips/otto/我觉得我是_你是职业选手吗.mp4",
+   "wav": "assets/meme_clips/otto/我觉得我是_你是职业选手吗.wav",
+   "source_bv": "BV1DV411q72V_p27",
+   "source_start": 0.0,
+   "source_end": 4.1,
+   "duration_s": 4.1,
+   "note": "2019 V5纪录片《敬行》",
+   "entries": [
+    "otto-wojuede"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_baiji",
+   "person": "otto",
+   "name": "白银圣经_癌症晚期",
+   "mp4": "assets/meme_clips/otto/白银圣经_癌症晚期.mp4",
+   "wav": "assets/meme_clips/otto/白银圣经_癌症晚期.wav",
+   "source_bv": "BV1DV411q72V_p01",
+   "source_start": 0.0,
+   "source_end": 13.5,
+   "duration_s": 13.5,
+   "note": "你白银觉得是我的锅/癌症晚期",
+   "entries": [
+    "otto-baiji",
+    "otto-cancer"
+   ],
+   "sensitivity": [
+    "insult/medical"
+   ]
+  },
+  {
+   "key": "otto_wozuimeng",
+   "person": "otto",
+   "name": "我白银我最猛_S8我上我能夺冠",
+   "mp4": "assets/meme_clips/otto/我白银我最猛_S8我上我能夺冠.mp4",
+   "wav": "assets/meme_clips/otto/我白银我最猛_S8我上我能夺冠.wav",
+   "source_bv": "BV1Bb4y1K7BW",
+   "source_start": 557.8,
+   "source_end": 565.5,
+   "duration_s": 7.7,
+   "note": "白银圣经高光",
+   "entries": [
+    "otto-wozuimeng"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_daye_sanlang",
+   "person": "otto",
+   "name": "打野的走位_刷B三狼",
+   "mp4": "assets/meme_clips/otto/打野的走位_刷B三狼.mp4",
+   "wav": "assets/meme_clips/otto/打野的走位_刷B三狼.wav",
+   "source_bv": "BV1Bb4y1K7BW",
+   "source_start": 165.8,
+   "source_end": 180.0,
+   "duration_s": 14.2,
+   "note": "打野的走位NMB离谱/刷B三狼",
+   "entries": [
+    "otto-sanlang",
+    "otto-daye"
+   ],
+   "sensitivity": [
+    "vulgar"
+   ]
+  },
+  {
+   "key": "otto_shuasanlang",
+   "person": "otto",
+   "name": "刷三狼_吉吉儿歌",
+   "mp4": "assets/meme_clips/otto/刷三狼_吉吉儿歌.mp4",
+   "wav": "assets/meme_clips/otto/刷三狼_吉吉儿歌.wav",
+   "source_bv": "BV14v411a79A",
+   "source_start": 0.0,
+   "source_end": 14.5,
+   "duration_s": 14.5,
+   "note": "吉吉儿歌版“刷三狼”",
+   "entries": [
+    "otto-sanlang"
+   ],
+   "sensitivity": [
+    "vulgar"
+   ]
+  },
+  {
+   "key": "otto_zhuang",
+   "person": "otto",
+   "name": "你在装什么我就不明白了",
+   "mp4": "assets/meme_clips/otto/你在装什么我就不明白了.mp4",
+   "wav": "assets/meme_clips/otto/你在装什么我就不明白了.wav",
+   "source_bv": "BV1Bb4y1K7BW",
+   "source_start": 198.5,
+   "source_end": 204.0,
+   "duration_s": 5.5,
+   "note": "你在装什么我就不明白了",
+   "entries": [
+    "otto-zhuangshenme"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_why",
+   "person": "otto",
+   "name": "为什么呀为什么",
+   "mp4": "assets/meme_clips/otto/为什么呀为什么.mp4",
+   "wav": "assets/meme_clips/otto/为什么呀为什么.wav",
+   "source_bv": "BV1Bb4y1K7BW",
+   "source_start": 247.5,
+   "source_end": 251.5,
+   "duration_s": 4.0,
+   "note": "为什么呀，为什么",
+   "entries": [
+    "otto-why"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_caosi",
+   "person": "otto",
+   "name": "草饲腻的嘛_原声",
+   "mp4": "assets/meme_clips/otto/草饲腻的嘛_原声.mp4",
+   "wav": "assets/meme_clips/otto/草饲腻的嘛_原声.wav",
+   "source_bv": "BV1Bb4y1K7BW",
+   "source_start": 58.8,
+   "source_end": 62.0,
+   "duration_s": 3.2,
+   "note": "高攻击性骂人空耳原声",
+   "entries": [
+    "otto-caosi"
+   ],
+   "sensitivity": [
+    "vulgar/insult"
+   ]
+  },
+  {
+   "key": "otto_duiyou",
+   "person": "otto",
+   "name": "队友呢队友呢救一下啊",
+   "mp4": "assets/meme_clips/otto/队友呢队友呢救一下啊.mp4",
+   "wav": "assets/meme_clips/otto/队友呢队友呢救一下啊.wav",
+   "source_bv": "BV1DV411q72V_p24",
+   "source_start": 0.0,
+   "source_end": 10.7,
+   "duration_s": 10.7,
+   "note": "原版队友呢语录",
+   "entries": [
+    "otto-duiyou"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_zhubi",
+   "person": "otto",
+   "name": "猪鼻吧这怎么这么菜啊",
+   "mp4": "assets/meme_clips/otto/猪鼻吧这怎么这么菜啊.mp4",
+   "wav": "assets/meme_clips/otto/猪鼻吧这怎么这么菜啊.wav",
+   "source_bv": "BV1Bb4y1K7BW",
+   "source_start": 101.5,
+   "source_end": 105.5,
+   "duration_s": 4.0,
+   "note": "猪鼻吧，这怎么这么菜啊",
+   "entries": [
+    "otto-zhubi"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_yuyue",
+   "person": "otto",
+   "name": "愉悦送走",
+   "mp4": "assets/meme_clips/otto/愉悦送走.mp4",
+   "wav": "assets/meme_clips/otto/愉悦送走.wav",
+   "source_bv": "BV1Bb4y1K7BW",
+   "source_start": 69.8,
+   "source_end": 75.0,
+   "duration_s": 5.2,
+   "note": "给你妈愉悦送走",
+   "entries": [
+    "otto-yuyue"
+   ],
+   "sensitivity": [
+    "vulgar/insult"
+   ]
+  },
+  {
+   "key": "otto_ganjiu",
+   "person": "otto",
+   "name": "干就完了",
+   "mp4": "assets/meme_clips/otto/干就完了.mp4",
+   "wav": "assets/meme_clips/otto/干就完了.wav",
+   "source_bv": "BV1Bb4y1K7BW",
+   "source_start": 91.0,
+   "source_end": 93.2,
+   "duration_s": 2.2,
+   "note": "干就完了",
+   "entries": [
+    "otto-ganjiu"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_chongci",
+   "person": "otto",
+   "name": "冲刺冲刺",
+   "mp4": "assets/meme_clips/otto/冲刺冲刺.mp4",
+   "wav": "assets/meme_clips/otto/冲刺冲刺.wav",
+   "source_bv": "BV1Bb4y1K7BW",
+   "source_start": 93.0,
+   "source_end": 98.0,
+   "duration_s": 5.0,
+   "note": "冲刺冲刺冲",
+   "entries": [
+    "otto-chongci"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_buxu",
+   "person": "otto",
+   "name": "你不许说他他是我爹",
+   "mp4": "assets/meme_clips/otto/你不许说他他是我爹.mp4",
+   "wav": "assets/meme_clips/otto/你不许说他他是我爹.wav",
+   "source_bv": "BV1Bb4y1K7BW",
+   "source_start": 106.5,
+   "source_end": 110.0,
+   "duration_s": 3.5,
+   "note": "你不许说他，他是我爹",
+   "entries": [
+    "otto-buxu-shuota"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_naomen",
+   "person": "otto",
+   "name": "脑门纹急下巴纹乐",
+   "mp4": "assets/meme_clips/otto/脑门纹急下巴纹乐.mp4",
+   "wav": "assets/meme_clips/otto/脑门纹急下巴纹乐.wav",
+   "source_bv": "BV1Bb4y1K7BW",
+   "source_start": 263.5,
+   "source_end": 273.6,
+   "duration_s": 10.1,
+   "note": "脑门纹个急，下巴纹个乐",
+   "entries": [
+    "otto-naomen"
+   ],
+   "sensitivity": [
+    "insult"
+   ]
+  },
+  {
+   "key": "otto_jiucaibaozi",
+   "person": "otto",
+   "name": "韭菜盒子",
+   "mp4": "assets/meme_clips/otto/韭菜盒子.mp4",
+   "wav": "assets/meme_clips/otto/韭菜盒子.wav",
+   "source_bv": "BV1Bb4y1K7BW",
+   "source_start": 47.5,
+   "source_end": 54.0,
+   "duration_s": 6.5,
+   "note": "韭菜盒子可老好吃了",
+   "entries": [
+    "otto-jiucaibaozi"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "otto_caicaiibei",
+   "person": "otto",
+   "name": "踩踩背_CCB",
+   "mp4": "assets/meme_clips/otto/踩踩背_CCB.mp4",
+   "wav": "assets/meme_clips/otto/踩踩背_CCB.wav",
+   "source_bv": "BV1B2R3YkEt9",
+   "source_start": 0.0,
+   "source_end": 15.0,
+   "duration_s": 15.0,
+   "note": "电棍笑传之踩踩背（豌豆笑传二创）",
+   "entries": [
+    "otto-caicaiibei"
+   ],
+   "sensitivity": [
+    "vulgar"
+   ]
+  },
+  {
+   "key": "otto_xiaoxuan",
+   "person": "otto",
+   "name": "以后就叫你小炫啊",
+   "mp4": "assets/meme_clips/otto/以后就叫你小炫啊.mp4",
+   "wav": "assets/meme_clips/otto/以后就叫你小炫啊.wav",
+   "source_bv": "BV1eK4y1j7cM",
+   "source_start": 0.0,
+   "source_end": 10.7,
+   "duration_s": 10.7,
+   "note": "电棍对炫狗的原声片段",
+   "entries": [
+    "otto-wocaoxuangou",
+    "otto-xiaoxuan"
+   ],
+   "sensitivity": [
+    "insult"
+   ]
+  },
+  {
+   "key": "ruo_wocaobing",
+   "person": "shanniruo",
+   "name": "卧槽冰",
+   "mp4": "assets/meme_clips/shanniruo/卧槽冰.mp4",
+   "wav": "assets/meme_clips/shanniruo/卧槽冰.wav",
+   "source_bv": "BV1q44y187wM",
+   "source_start": 0.0,
+   "source_end": 15.1,
+   "duration_s": 15.1,
+   "note": "山泥若“卧槽！冰！”鬼叫（敏感：涉毒梗）",
+   "entries": [
+    "ruo-wocaobing"
+   ],
+   "sensitivity": [
+    "drug-reference"
+   ]
+  },
+  {
+   "key": "ruo_uzi_shen",
+   "person": "shanniruo",
+   "name": "乌兹永远的神",
+   "mp4": "assets/meme_clips/shanniruo/乌兹永远的神.mp4",
+   "wav": "assets/meme_clips/shanniruo/乌兹永远的神.wav",
+   "source_bv": "BV1nJ411s7vQ",
+   "source_start": 0.0,
+   "source_end": 9.0,
+   "duration_s": 9.0,
+   "note": "马上又可以看到我的乌兹了/乌兹啊永远的神",
+   "entries": [
+    "ruo-yongyuan-de-shen"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "ruo_uzi_five",
+   "person": "shanniruo",
+   "name": "乌兹一个人打五个",
+   "mp4": "assets/meme_clips/shanniruo/乌兹一个人打五个.mp4",
+   "wav": "assets/meme_clips/shanniruo/乌兹一个人打五个.wav",
+   "source_bv": "BV1nJ411s7vQ",
+   "source_start": 17.0,
+   "source_end": 26.0,
+   "duration_s": 9.0,
+   "note": "乌兹一个人就可以打五个人",
+   "entries": [
+    "ruo-yongyuan-de-shen"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "ruo_bufanfa",
+   "person": "shanniruo",
+   "name": "主播不犯法_当庄要被警察抓",
+   "mp4": "assets/meme_clips/shanniruo/主播不犯法_当庄要被警察抓.mp4",
+   "wav": "assets/meme_clips/shanniruo/主播不犯法_当庄要被警察抓.wav",
+   "source_bv": "BV1qx4y1J75h",
+   "source_start": 419.0,
+   "source_end": 438.0,
+   "duration_s": 19.0,
+   "note": "被捕前“主播不犯法/当庄要被警察抓”",
+   "entries": [
+    "ruo-bufanfa"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "ruo_yinjian",
+   "person": "shanniruo",
+   "name": "只能阴间再见了",
+   "mp4": "assets/meme_clips/shanniruo/只能阴间再见了.mp4",
+   "wav": "assets/meme_clips/shanniruo/只能阴间再见了.wav",
+   "source_bv": "BV1qx4y1J75h",
+   "source_start": 413.5,
+   "source_end": 420.3,
+   "duration_s": 6.8,
+   "note": "只能阴间再见了",
+   "entries": [
+    "ruo-yinjian"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "ruo_yituoshi",
+   "person": "shanniruo",
+   "name": "一坨屎这个芜湖大司马的徒弟",
+   "mp4": "assets/meme_clips/shanniruo/一坨屎这个芜湖大司马的徒弟.mp4",
+   "wav": "assets/meme_clips/shanniruo/一坨屎这个芜湖大司马的徒弟.wav",
+   "source_bv": "BV1qx4y1J75h",
+   "source_start": 199.8,
+   "source_end": 205.5,
+   "duration_s": 5.7,
+   "note": "一坨屎这个芜湖大司马的徒弟",
+   "entries": [
+    "ruo-yituoshi"
+   ],
+   "sensitivity": [
+    "insult"
+   ]
+  },
+  {
+   "key": "ruo_weiwwei",
+   "person": "shanniruo",
+   "name": "喂喂喂",
+   "mp4": "assets/meme_clips/shanniruo/喂喂喂.mp4",
+   "wav": "assets/meme_clips/shanniruo/喂喂喂.wav",
+   "source_bv": "BV1qx4y1J75h",
+   "source_start": 35.8,
+   "source_end": 46.0,
+   "duration_s": 10.2,
+   "note": "喂喂喂连叫",
+   "entries": [
+    "ruo-weiweiwei"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "ruo_tengyang",
+   "person": "shanniruo",
+   "name": "滕杨天下_庭审片段",
+   "mp4": "assets/meme_clips/shanniruo/滕杨天下_庭审片段.mp4",
+   "wav": "assets/meme_clips/shanniruo/滕杨天下_庭审片段.wav",
+   "source_bv": "BV1qx4y1J75h",
+   "source_start": 578.8,
+   "source_end": 583.2,
+   "duration_s": 4.4,
+   "note": "公开庭审画面（敏感：真实姓名/个人情况）",
+   "entries": [
+    "ruo-tengyang"
+   ],
+   "sensitivity": [
+    "privacy/real-name"
+   ]
+  },
+  {
+   "key": "ruo_tihao",
+   "person": "shanniruo",
+   "name": "卧槽踢得好爽",
+   "mp4": "assets/meme_clips/shanniruo/卧槽踢得好爽.mp4",
+   "wav": "assets/meme_clips/shanniruo/卧槽踢得好爽.wav",
+   "source_bv": "BV1qx4y1J75h",
+   "source_start": 550.5,
+   "source_end": 558.5,
+   "duration_s": 8.0,
+   "note": "看球时“卧槽踢得好爽”",
+   "entries": [
+    "ruo-tihao"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "gou_s6",
+   "person": "xuandog",
+   "name": "S6第一个王者",
+   "mp4": "assets/meme_clips/xuandog/S6第一个王者.mp4",
+   "wav": "assets/meme_clips/xuandog/S6第一个王者.wav",
+   "source_bv": "BV13x421k7jm",
+   "source_start": 13.5,
+   "source_end": 24.5,
+   "duration_s": 11.0,
+   "note": "S6登顶/第一个王者的故事",
+   "entries": [
+    "gou-s6-diyige-wangzhe"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "gou_hanjinliang",
+   "person": "xuandog",
+   "name": "含金量",
+   "mp4": "assets/meme_clips/xuandog/含金量.mp4",
+   "wav": "assets/meme_clips/xuandog/含金量.wav",
+   "source_bv": "BV13x421k7jm",
+   "source_start": 68.0,
+   "source_end": 76.4,
+   "duration_s": 8.4,
+   "note": "这就是S6和S5的含金量",
+   "entries": [
+    "gou-hanjinliang"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "gou_longge",
+   "person": "xuandog",
+   "name": "龙哥就是龙",
+   "mp4": "assets/meme_clips/xuandog/龙哥就是龙.mp4",
+   "wav": "assets/meme_clips/xuandog/龙哥就是龙.wav",
+   "source_bv": "BV13x421k7jm",
+   "source_start": 86.2,
+   "source_end": 96.5,
+   "duration_s": 10.3,
+   "note": "龙哥就是龙",
+   "entries": [
+    "gou-longge"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "gou_haolong",
+   "person": "xuandog",
+   "name": "昊龙昊龙在世真龙",
+   "mp4": "assets/meme_clips/xuandog/昊龙昊龙在世真龙.mp4",
+   "wav": "assets/meme_clips/xuandog/昊龙昊龙在世真龙.wav",
+   "source_bv": "BV13x421k7jm",
+   "source_start": 110.5,
+   "source_end": 127.0,
+   "duration_s": 16.5,
+   "note": "昊龙昊龙，在世真龙",
+   "entries": [
+    "gou-haolong"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "gou_qingchun",
+   "person": "xuandog",
+   "name": "你的青春由我last炫无限复活",
+   "mp4": "assets/meme_clips/xuandog/你的青春由我last炫无限复活.mp4",
+   "wav": "assets/meme_clips/xuandog/你的青春由我last炫无限复活.wav",
+   "source_bv": "BV13x421k7jm",
+   "source_start": 360.5,
+   "source_end": 369.0,
+   "duration_s": 8.5,
+   "note": "你的青春由我last炫来无限复活",
+   "entries": [
+    "gou-qingchun"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "gou_aabb",
+   "person": "xuandog",
+   "name": "AA又BB_轻轻又松松",
+   "mp4": "assets/meme_clips/xuandog/AA又BB_轻轻又松松.mp4",
+   "wav": "assets/meme_clips/xuandog/AA又BB_轻轻又松松.wav",
+   "source_bv": "BV13x421k7jm",
+   "source_start": 276.0,
+   "source_end": 283.0,
+   "duration_s": 7.0,
+   "note": "AA又BB句式：轻轻又松松",
+   "entries": [
+    "gou-aabb"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "gou_qiangzhe",
+   "person": "xuandog",
+   "name": "强者就是要羞辱弱者",
+   "mp4": "assets/meme_clips/xuandog/强者就是要羞辱弱者.mp4",
+   "wav": "assets/meme_clips/xuandog/强者就是要羞辱弱者.wav",
+   "source_bv": "BV1Kb4y1i7Td",
+   "source_start": 2.5,
+   "source_end": 17.0,
+   "duration_s": 14.5,
+   "note": "强者就是要羞辱弱者",
+   "entries": [
+    "gou-qiangzhe"
+   ],
+   "sensitivity": [
+    "edgy"
+   ]
+  },
+  {
+   "key": "gou_aha",
+   "person": "xuandog",
+   "name": "啊哈",
+   "mp4": "assets/meme_clips/xuandog/啊哈.mp4",
+   "wav": "assets/meme_clips/xuandog/啊哈.wav",
+   "source_bv": "BV195ttz9EWs",
+   "source_start": 0.0,
+   "source_end": 12.3,
+   "duration_s": 12.3,
+   "note": "炫狗“啊哈”鬼叫",
+   "entries": [
+    "gou-aha"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "gou_chenglu",
+   "person": "xuandog",
+   "name": "程璐玩的好极限",
+   "mp4": "assets/meme_clips/xuandog/程璐玩的好极限.mp4",
+   "wav": "assets/meme_clips/xuandog/程璐玩的好极限.wav",
+   "source_bv": "BV1A341177KE",
+   "source_start": 0.0,
+   "source_end": 13.8,
+   "duration_s": 13.8,
+   "note": "程璐玩的好极限啊",
+   "entries": [
+    "gou-chenglu-wan-de-hao-jixian"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "gou_matou",
+   "person": "xuandog",
+   "name": "马头_码头",
+   "mp4": "assets/meme_clips/xuandog/马头_码头.mp4",
+   "wav": "assets/meme_clips/xuandog/马头_码头.wav",
+   "source_bv": "BV1gNomYNEon",
+   "source_start": 0.0,
+   "source_end": 15.0,
+   "duration_s": 15.0,
+   "note": "炫神连喊“马头”（TheShy）",
+   "entries": [
+    "gou-matou"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "gou_woshigou",
+   "person": "xuandog",
+   "name": "我是狗_怎么肯定不是狗呀",
+   "mp4": "assets/meme_clips/xuandog/我是狗_怎么肯定不是狗呀.mp4",
+   "wav": "assets/meme_clips/xuandog/我是狗_怎么肯定不是狗呀.wav",
+   "source_bv": "BV13x421k7jm",
+   "source_start": 140.0,
+   "source_end": 148.0,
+   "duration_s": 8.0,
+   "note": "我是狗/怎么肯定不是狗呀",
+   "entries": [
+    "gou-woshigou"
+   ],
+   "sensitivity": []
+  },
+  {
+   "key": "gou_chougo",
+   "person": "xuandog",
+   "name": "炫狗_我是狗臭狗",
+   "mp4": "assets/meme_clips/xuandog/炫狗_我是狗臭狗.mp4",
+   "wav": "assets/meme_clips/xuandog/炫狗_我是狗臭狗.wav",
+   "source_bv": "BV1M441167b9",
+   "source_start": 8.8,
+   "source_end": 13.0,
+   "duration_s": 4.2,
+   "note": "我是狗啊，我是狗臭狗",
+   "entries": [
+    "gou-xuangou",
+    "gou-chougo"
+   ],
+   "sensitivity": [
+    "insult/self"
+   ]
+  },
+  {
+   "key": "otto_laugh",
+   "person": "otto",
+   "name": "电棍笑声_欸哈哈哈哈",
+   "mp4": "assets/meme_clips/otto/电棍笑声_欸哈哈哈哈.mp4",
+   "wav": "assets/meme_clips/otto/电棍笑声_欸哈哈哈哈.wav",
+   "source_bv": "BV12B4y1s7Bd",
+   "source_start": 0.0,
+   "source_end": 12.0,
+   "duration_s": 12.0,
+   "note": "电棍标志性笑声",
+   "entries": [
+    "otto-laugh"
+   ],
+   "sensitivity": []
+  }
+ ]
+}

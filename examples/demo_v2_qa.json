@@ -1,0 +1,92 @@
+{
+ "duration": 21.14,
+ "ebur128": {
+  "lufs": -8.6,
+  "lra": 2.0,
+  "true_peak": 0.0
+ },
+ "side_mid_db": -7.9,
+ "clip_frac": 1e-05,
+ "stereo_corr": 0.722,
+ "bpm": 129.2,
+ "key": "A major",
+ "vocal_f0_median_hz": 171.5,
+ "vocal_f0_range_p10_p90_st": 14.9,
+ "vocal_high_gt400_frac": 0.0,
+ "vocal_envelope_centroid_hz": 1704.0,
+ "note_rate_per_s": 3.26,
+ "interval_stepwise_frac": 0.603,
+ "interval_leap5_frac": 0.265,
+ "interval_same_frac": 0.044,
+ "note_dur_median_sixteenths": 0.6,
+ "vocal_minus_music_db": -2.1,
+ "plan": {
+  "n_notes": 56,
+  "interval_stepwise_frac": 0.727,
+  "interval_leap5_frac": 0.127,
+  "interval_same_frac": 0.036,
+  "note_rate_per_s": 2.65,
+  "f0_median_hz": 174.6,
+  "note_dur_median_sixteenths": 2.0,
+  "high_gt400_frac_notes": 0.0,
+  "with_cents_frac": 0.554,
+  "with_slide_frac": 0.179,
+  "with_vibrato_frac": 0.161
+ },
+ "checks": {
+  "f0_median_hz": {
+   "value": 174.6,
+   "range": [
+    170,
+    410
+   ],
+   "pass": true,
+   "source": "plan"
+  },
+  "note_rate_per_s": {
+   "value": 2.65,
+   "range": [
+    1.8,
+    5.2
+   ],
+   "pass": true,
+   "source": "plan"
+  },
+  "interval_stepwise_frac": {
+   "value": 0.727,
+   "range": [
+    0.48,
+    0.78
+   ],
+   "pass": true,
+   "source": "plan"
+  },
+  "interval_leap5_frac": {
+   "value": 0.127,
+   "range": [
+    0.1,
+    0.38
+   ],
+   "pass": true,
+   "source": "plan"
+  },
+  "note_dur_median_sixteenths": {
+   "value": 2.0,
+   "range": [
+    0.7,
+    2.2
+   ],
+   "pass": true,
+   "source": "plan"
+  },
+  "vocal_envelope_centroid_hz": {
+   "value": 1704.0,
+   "range": [
+    1500,
+    2300
+   ],
+   "pass": true,
+   "source": "signal"
+  }
+ }
+}
