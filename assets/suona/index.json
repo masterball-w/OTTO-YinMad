@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "updated": "2026-12-26",
+  "description": "电棍 otto 吹唢呐动态视频素材包，用于和 otto_dudu / 嘟嘟嘟领奏音轨同步联动挂件。",
+  "default_overlay": "assets/suona/suona_alpha_loop.webm",
+  "recommended_position": {
+    "pos": "bottom-right",
+    "scale": 0.30,
+    "margin_x": 36,
+    "margin_bottom": 110,
+    "note": "抬高 margin_bottom=110px（720p 下）以避开底部卡拉 OK 歌词字幕区。"
+  },
+  "assets": [
+    {
+      "id": "suona_alpha_loop",
+      "path": "assets/suona/suona_alpha_loop.webm",
+      "codec": "vp9-yuva420p",
+      "size": "848x706",
+      "fps": 25.0,
+      "duration_s": 7.48,
+      "source_bv": "BV1RVaye9EPK",
+      "author": "逢封fn_eg",
+      "chroma_key_hex": "#13FF08",
+      "watermark": false,
+      "role": "首选透明循环挂件：电棍戴兔耳帽举真唢呐吹奏，已去绿幕并 despill，可直接叠在任意视频上。"
+    },
+    {
+      "id": "suona_gb_1",
+      "path": "assets/suona/suona_gb_1.mp4",
+      "wav": "assets/suona/suona_gb_1.wav",
+      "size": "1280x720",
+      "fps": 25.0,
+      "duration_s": 7.55,
+      "source_bv": "BV1RVaye9EPK",
+      "author": "逢封fn_eg",
+      "chroma_key_hex": "#13FF08",
+      "watermark": false,
+      "role": "原始纯绿幕高清吹真唢呐视频（无水印），需要自定义色键参数时使用。"
+    },
+    {
+      "id": "suona_gb_2",
+      "path": "assets/suona/suona_gb_2.mp4",
+      "wav": "assets/suona/suona_gb_2.wav",
+      "size": "1280x720",
+      "duration_s": 3.92,
+      "source_bv": "BV1eQ4y1Y7mB",
+      "author": "空白-1KHz",
+      "chroma_key_hex": "#25CB06",
+      "watermark": true,
+      "role": "备用绿幕素材（右下角有 B 站水印）：含原声“嘟嘟嘟给你妈愉悦送走好吧”。"
+    },
+    {
+      "id": "suona_dudu_clip",
+      "path": "assets/suona/suona_dudu_clip.mp4",
+      "wav": "assets/suona/suona_dudu_clip.wav",
+      "size": "1280x720",
+      "duration_s": 5.87,
+      "source_bv": "BV1R5411778D",
+      "author": "布布布布洛芬",
+      "watermark": false,
+      "role": "直播连嘟嘟嘟原片切片（右下角摄像头），可做画中画参考或取嘟嘟嘟音频。"
+    }
+  ],
+  "usage_examples": [
+    "python scripts/suona_overlay.py --video in.mp4 --windows \"12.0-18.5,64.0-72.0\" --out out_suona.mp4",
+    "python scripts/suona_overlay.py --video in.mp4 --dudu-json work/zoo_score.json --bounce-bpm 128 --out out_suona.mp4"
+  ]
+}

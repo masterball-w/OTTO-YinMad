@@ -479,11 +479,17 @@ def phrase_ref_contour(notes, windows, grid, ref, limits, transpose,
         near = dist <= 0.060
         # Always construct smooth phrase nominal baseline so ref dropouts/octave-errors
         # decay cleanly back to each note's nominal MIDI instead of clamping/ramping wildly.
-        nom = np.empty_like(g_t)
-        for gk in grp:
-            gi, gj = np.searchsorted(grid, [windows[gk]['start'] - 1e-10, windows[gk]['end'] - 1e-10])
+        # IMPORTANT: initialize with full_like (never empty_like!) so short inter-note gaps
+        # never retain uninitialized 1e+246 garbage that poisons gaussian_filter1d -> NaN!
+        nom = np.full_like(g_t, float(notes[grp[0]]['midi']))
+        for idx_g, gk in enumerate(grp):
+            gi = np.searchsorted(grid, windows[gk]['start'] - 1e-10)
+            if idx_g + 1 < len(grp):
+                gj = np.searchsorted(grid, windows[grp[idx_g + 1]]['start'] - 1e-10)
+            else:
+                gj = np.searchsorted(grid, windows[gk]['end'] - 1e-10)
             a0 = max(0, gi - i_ph)
-            a1 = min(len(nom), gj - i_ph)
+            a1 = min(len(nom), max(a0, gj - i_ph))
             if a1 > a0:
                 nom[a0:a1] = float(notes[gk]['midi'])
         if len(nom) >= 7:
@@ -510,6 +516,7 @@ def phrase_ref_contour(notes, windows, grid, ref, limits, transpose,
             dp = np.abs(np.gradient(interp_m))
             flat = (dp < 0.07) & (np.abs(interp_m - loc_med) < 0.30)
             interp_m = np.where(flat, interp_m + q * (loc_med - interp_m), interp_m)
+        interp_m = np.clip(np.nan_to_num(interp_m, nan=float(notes[grp[0]]['midi']), posinf=108.0, neginf=24.0), 24.0, 108.0)
         ph_midi[i_ph:j_ph] = interp_m
         ph_tracked[i_ph:j_ph] = near
     return ph_midi, ph_tracked

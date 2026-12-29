@@ -20,7 +20,7 @@
 
 ## 有什么特别之处
 
-- **66 条动物园梗词典 + 52 条原声切片**：`meme_dict.json` 按电棍 / 山泥若 / 炫狗归属收录词条、出处、敏感度与填词提示；`assets/meme_clips/` 按内容命名的 `.mp4` + `.wav` 切片，`index.json` 记来源 BVID 与源内起止。`meme_dict.py` 查词/校验，`lyric_fill.py` 出字数与押韵工作单并审稿。
+- **123 条动物园梗词典 + 83 条原声切片**：`meme_dict.json` 按电棍 / 山泥若 / 炫狗归属收录词条、出处、敏感度与填词提示；`assets/meme_clips/` 按内容命名的 `.mp4` + `.wav` 切片，`index.json` 记来源 BVID 与源内起止。`meme_dict.py` 查词/校验，`lyric_fill.py` 出字数与押韵工作单并审稿。
 - **7 大人声乐器预设**：`assets/instrument_presets.json` 收录实测预设 `otto_dudu`（标志性「嘟嘟嘟」伪唢呐主奏）、`otto_wao`、`otto_bass`、`otto_daoli`、`otto_oxg`、`xuandog_aha`、`shanniruo_bin`；`vocal_instrument.py` 可把人声采样变成 lead / stab / pluck / arp / chord / bass，旧 `dudu_lead.py` 作为兼容封装保留。
 - **自然连唱，不再「一顿一顿」**：整句 TTS 连读（禁逗号分字）+ `duration_factor` 控速 + `afftdn` 去噪（禁 `loudnorm` 抬底噪）；参考音严格筛查单人无 BGM、发声张力与音域匹配。
 - **`fa_slice.py` 强制对齐**：FunASR `fa-zh` 逐字对齐 + 辅音能量谷保护 + 去起音死静音；`post` 轻量 HPF / 去嘶声。
@@ -79,7 +79,7 @@ python scripts/check_sync.py
 SKILL.md
 assets/
   instrument_presets.json     # 7 大动物园人声乐器预设
-  meme_clips/                 # 52 条按内容命名的 mp4+wav 切片及 index.json / sources.json
+  meme_clips/                 # 83 组 mp4+wav 切片，来源见 index.json，署名见 sources.json 和 additional_credits.json
 references/                   # 梗词典、填词、对齐、调参、语料、克隆、画面规范
 examples/                     # Demo v2 计划与 QA 样例
 scripts/

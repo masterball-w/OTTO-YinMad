@@ -27,14 +27,14 @@ description: 制作、修改和验收电棍（otto）音 MAD、鬼畜调音、�
 | 现有旋律配新词、返修串字或气口 | 先读 [参考源与逐字对齐](references/reference-and-syllable-alignment.md)，核实原唱内容，分别对齐原唱和新词源声。再读 [扒谱与锁音高](references/melody-transcription-and-pitch-lock.md) 生成可执行计划。 |
 | 取原声、鬼叫或替换某个字 | 查 [语料与来源](references/corpus.md)、`references/corpus_index.json` 和 `references/sources.json`。保留来源、切入切出点和原始语气，复听有无带出邻字。 |
 | 原声缺字、改词或配音 | 见 [本地语音克隆](references/voice-cloning-local.md)。按句生成再按音节调音，核对 manifest、发音和实际文件。关键梗可单独用原声替换并复验边界。 |
-| 重编乐器、用“嘟”做伪唢呐、修拍感或检查封装 | 见 [采样编曲、节奏与交付](references/rhythm-and-delivery.md)。分开测拍速、强拍位置、采样起音、成片延时。 |
+| 重编乐器、用“嘟”做伪唢呐、挂吹唢呐动态、修拍感或检查封装 | 见 [采样编曲、节奏与交付](references/rhythm-and-delivery.md)。分开测拍速、强拍位置、采样起音、成片延时；“嘟嘟嘟”段可用 `assets/suona/` 与 `scripts/suona_overlay.py` 同步挂吹唢呐动态。 |
 | 跟脸、字幕遮盖、贴纸或画面收尾 | 见 [分镜跟踪与字幕](references/visual-style.md)。先验连续帧，再检查全片。 |
 | 整片 coding-video 级画面（分镜/动效/艺术风格引擎/生成素材/包装） | 先 `python scripts/coding_video.py doctor`（看本机可用性）与 `recommend "<需求>"`，再读 [coding-video 引擎集成](references/coding-video-engines.md)：画面/合成走 `D:\program\videomake` 的 `video-studio` 九阶段（Flow D 鬼畜）与 Remotion / OpenFilm / lemo-opuscar / huashu-art-motion / video-shotcraft / cinematic / Manim / motion-prompt / ComfyUI；音MAD 声音、调音、梗与字幕时间轴仍用本技能。 |
 | 配音二创 | 见 [小风儿式配音](references/xiaofeng-dubbing-logic.md)。以动作与镜头安排旁白、角色、环境声、倒放或变速片段。关键台词要清楚，不必强加持续配乐或唱腔。 |
 
 ## 词：动物园梗词典与填词
 
-词典在 `references/meme_dict.json`（66 条：电棍 40 / 山泥若 11 / 炫狗 15），配套 `references/meme-dictionary.md`、`references/lyric-writing.md` 和 `assets/meme_clips/`（52 条按内容命名的切片，每条 `.mp4` + `.wav`，`index.json` 记来源 BVID 与源内起止）。切片按人物分目录：`otto/`、`shanniruo/`、`xuandog/`。
+词典在 `references/meme_dict.json`（123 条：电棍 97 / 山泥若 11 / 炫狗 15），配套 `references/meme-dictionary.md`、`references/lyric-writing.md` 和 `assets/meme_clips/`（83 条按内容命名的切片：电棍 62 / 山泥若 9 / 炫狗 12，每条 `.mp4` + `.wav`，`index.json` 记来源 BVID 与源内起止；另附 `assets/suona/` 吹唢呐透明动态挂件包）。切片按人物分目录：`otto/`、`shanniruo/`、`xuandog/`。
 
 ```bash
 python scripts/meme_dict.py stats
@@ -60,7 +60,7 @@ python scripts/lyric_fill.py rhyme --people otto,xuandog --safe-only
 
 - 以自然连唱和人物原声特色的平衡为目标。正式翻唱优先用**自然整句 TTS**（禁用逗号分字；通过 `duration_factor` 放慢），参考音**必查严格单人无 BGM 且音域/发声态匹配**（优先自然胸声口播，建议 `|ref_med_f0 − target_med_f0| ≤ 4 st`，禁把高音喊叫干声硬压低 6+ st；有 BGM 先 `rea-video stems`；禁用混入采访女声的旧 `otto_ref_p27.wav`），清洗**禁用 `loudnorm`**（已改为 `afftdn` + 活跃帧 RMS 归一）。谐音/易吞字梗词可用明确同音字重克隆并实听选片。
 - 连续语流用 `scripts/fa_slice.py align`（`fa-zh`）+ `fa_slice.py slice`（限制边距上限 + 清辅音能量谷保护 + 去起音死静音）切字；短尾字吃字须紧裁 `peak − 14 dB` 后的衰减尾、微扩时值并用临时补静音参考副本避免越界。调音推荐 `scripts/pitch_lock_tune.py --tune-preset crisp`（自动启用 `--no-preserve-consonant --smart-long-hold --link-legato --glide-ms 24 --pcenter-align 40 --ref-follow-strength 0.96 --pitch-quantize 0.25 --presence-db 2.6 --vocal-drive 0.22 --level-strength 0.35 --fade-in-ms 3.0 --voiced-ap-scale 0.78 --auto-long-vibrato 0`；含全音节歌唱化辅音压缩+元音延音、字头咬字激励、整句连续 F0 彩带、并联谐波饱和压缩、75% 乐句动态随动与分频去气声；燃曲参考音优先 `你在装什么我就不明白了.wav`，`duration_factor=1.05–1.15` 防“肾虚感”；偏自然唱腔选 `natural`）；低音区超长拖音（`dur ≥ 1.5s`）建议切 `--sustain-mode linear --voiced-ap-scale 0.60 --melisma-formant-follow 0.0`。
-- 阅读 [调音参数与手工校准](references/melody-transcription-and-pitch-lock.md)。调音加 `--report articulation.json`。需要时用 `body/hold/curve/melisma/sustain_mode` 精细指定；真实气口在前字设 `join:"rest"`。调性降高时人声与伴奏须用 `rubberband` **同幅度移调**，高音副歌超音域时仅对该段**降整八度**保持合调。多声部动物园人声乐器化用 `scripts/vocal_instrument.py`（内置 `otto_dudu / otto_wao / otto_bass / otto_daoli / otto_oxg / xuandog_aha / shanniruo_bin` 7 大实测预设；原 `scripts/dudu_lead.py` 保留兼容封装）。
+- 阅读 [调音参数与手工校准](references/melody-transcription-and-pitch-lock.md)。调音加 `--report articulation.json`。需要时用 `body/hold/curve/melisma/sustain_mode` 精细指定；真实气口在前字设 `join:"rest"`。调性降高时人声与伴奏须用 `rubberband` **同幅度移调**，高音副歌超音域时仅对该段**降整八度**保持合调。多声部动物园人声乐器化用 `scripts/vocal_instrument.py`（内置 `otto_dudu / otto_wao / otto_bass / otto_daoli / otto_oxg / xuandog_aha / shanniruo_bin` 7 大实测预设；原 `scripts/dudu_lead.py` 保留兼容封装）；`otto_dudu` / 嘟嘟嘟段可搭配 `scripts/suona_overlay.py` 与 `assets/suona/suona_alpha_loop.webm` 同步挂吹唢呐动态。
 - 原 MV 默认沿用局部磨砂、上下两行错时滚动和逐字高亮。可用 [滚动字幕命令](references/rolling.md) 按原字幕区域和出现时段处理，不覆盖剧情字幕。继续遵守本技能的专属贴图、梗库和画面要求。
 
 ## 制作入口
@@ -92,7 +92,7 @@ python scripts/lyric_fill.py rhyme --people otto,xuandog --safe-only
 
 - [原声与克隆路线](references/voice-cloning.md)、[调音参考实例](references/tuning-reference-BV1bV4y1k7tF.md)、[样本统计](references/tuning-data.md) 和 `references/measured_tracks.json` 用于比较听感。样本的音域、密度、响度和移调量不作统一门槛。
 - [旧曲样片](references/sample-huangshazi.md) 和 `examples/README.md` 记录早期方法。复用示例前核对命令和当前脚本。`otto_mad.py qa` 可辅助统计，逐字位置、节奏与成片同步需单独检查。
-- [动物园梗词典](references/meme-dictionary.md)（`references/meme_dict.json`、`assets/meme_clips/`）与 [填词流程](references/lyric-writing.md)：66 条词条（电棍/山泥若/炫狗）+ 52 条原声/视频切片；`scripts/meme_dict.py` / `scripts/lyric_fill.py` 可直接运行。
+- [动物园梗词典](references/meme-dictionary.md)（`references/meme_dict.json`、`assets/meme_clips/`）与 [填词流程](references/lyric-writing.md)：123 条词条（电棍 97 / 山泥若 11 / 炫狗 15）+ 83 条原声/视频切片 + `assets/suona/` 吹唢呐动态挂件；`scripts/meme_dict.py` / `scripts/lyric_fill.py` / `scripts/suona_overlay.py` 可直接运行。
 
 ## 连唱听检
 

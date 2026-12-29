@@ -2,27 +2,30 @@
 
 本地二创研究用素材：每条按“内容”命名，同时提供 `.mp4`（画面/口型/剪辑参考）与 `.wav`（单声道 44.1k 原声）。索引见 `index.json`，源视频标题/UP 主见 `sources.json`，词条解释见 `references/meme_dict.json` / `references/meme-dictionary.md`。
 
-- 切片总数：**52**（mp4+wav 共 104 个文件；约 90MB，总时长约 8.4 分钟）
+- 切片总数：**83**（mp4+wav 共 166 个文件；约 189.7MB，总时长约 16.0 分钟）
+- 人物分布：电棍 otto **62** 条 / 山泥若 **9** 条 / 炫狗 **12** 条
+- 另有电棍吹唢呐透明动态挂件包：`assets/suona/`（配合 `scripts/suona_overlay.py` 与 `otto_dudu` 音轨同步联动）
 - 目录：`otto/`、`shanniruo/`、`xuandog/`
-- 来源混合：原视频/直播原声切片、合集剪辑、以及注明性质的二创名场面；每条 `source_bv` 与 `source_start/source_end` 记在 `index.json`。
+- 来源混合：原视频/直播原声切片、高播放量嘴臭对线剪辑、以及注明性质的二创名场面；每条 `source_bv` 与 `source_start/source_end` 记在 `index.json`。
 - 版权归原作者/主播；仅本地二创参考，未上传。公开使用请自行核对授权、平台 AI/二创标注与肖像/隐私要求。
 - 高敏切片（`sensitivity` 非空）不要用于大众向歌词或公开传播的恶搞；`卧槽冰/小溜` 涉毒联想、`滕杨天下` 涉真实姓名、`草饲腻的嘛/踩踩背/主播不犯法` 等含粗口或刑案，先看词条说明。
 
 ## 用法
 
 ```bash
-# 查词条对应切片（任选其一）
 python scripts/meme_dict.py clip 欧西给
 python scripts/meme_dict.py get otto-ouxi-gei
+python scripts/meme_dict.py get otto-jiutong-kaida
 python scripts/meme_dict.py get gou-hanjinliang
+```
 
 ## 切片清单（按人物）
 
-### 电棍 otto（31 条）
+### 电棍 otto（62 条）
 
 | 文件名（同名 .mp4/.wav） | 时长 | 来源 | 源内区间 | 词条 | 敏感 | 备注 |
 |---|---:|---|---|---|---|---|
-| `说的道理_大家好啊我是说的道理` | 6.0s | BV1JB4y1s7Dk | 0.0–5.95s | otto-shuodedaoli | — | 原视频开场白 |
+| `说的道理_大家好啊我是说的道理` | 6.0s | BV1JB4y1s7Dk | 0.0–6.0s | otto-shuodedaoli | — | 原视频开场白 |
 | `欧西给_宝贝主题曲片段` | 8.5s | BV1Ng4y1i7uZ | 64.0–72.5s | otto-ouxi-gei | — | 二创名曲中“欧西给”反复段 |
 | `奥利安费_原声还原` | 15.0s | BV17v4116781 | 0.0–15.0s | otto-ao-li-an-fei | — | 倒放“别追了”的还原演示 |
 | `古神语_六秒八句` | 14.2s | BV15K4y1v7cj | 0.0–14.2s | otto-ounei-shou, otto-ao-li-an-fei, otto-all-in | — | 快速念出多句古神语 |
@@ -53,6 +56,37 @@ python scripts/meme_dict.py get gou-hanjinliang
 | `踩踩背_CCB` | 15.0s | BV1B2R3YkEt9 | 0.0–15.0s | otto-caicaiibei | vulgar | 电棍笑传之踩踩背（豌豆笑传二创） |
 | `以后就叫你小炫啊` | 10.7s | BV1eK4y1j7cM | 0.0–10.7s | otto-wocaoxuangou, otto-xiaoxuan | insult | 电棍对炫狗的原声片段 |
 | `电棍笑声_欸哈哈哈哈` | 12.0s | BV12B4y1s7Bd | 0.0–12.0s | otto-laugh | — | 电棍标志性笑声 |
+| `一得阁拉米` | 10.8s | BV1qH4y1Z7cM | 0.0–10.8s | otto-yidegelami | vulgar | 一得阁拉米倒放古神语（实听清晰） |
+| `小炮跳脸名场面` | 14.0s | BV1iT4y1u7nH | 0.5–14.5s | otto-xiaopao-tiaolian | — | 38.1万播放：小炮跳脸名场面 |
+| `吃俩韭菜盒子_吃饱饱的` | 15.6s | BV1yV411E76G | 0.0–15.6s | otto-jiucaibaozi | — | 暖心电棍：吃俩韭菜盒子吃饱饱的（实听清晰，含“贼JB好吃/营养这一块的”，剪辑节奏偏快） |
+| `阿米诺斯_阐述你的梦_什么B动静` | 15.0s | BV1D6tjeZEYK | 34.0–49.0s | otto-aminuos, otto-chanshu-meng, otto-b-dongjing | vulgar/insult | 80.5万播放：牛魔酬宾/一得阁拉米/阿米诺斯/阐述你的梦 |
+| `电棍出溜ber_外号由来` | 15.0s | BV1XN411y7En | 26.5–41.5s | otto-chuliuber | — | 电棍出溜ber外号由来 |
+| `电棍日语流道歉` | 15.0s | BV1Hw4m1X7Fc | 16.0–31.0s | otto-riyu-daoqian | — | 老头杯后日语流道歉名场面 |
+| `轮椅梗由来_太空舱` | 15.0s | BV18x4y1y7J4 | 23.5–38.5s | otto-lunyi | — | 深蹲抽筋买太空舱轮椅梗由来 |
+| `电竞经理otto嘴臭语音` | 15.0s | BV1tF411x7kV | 16.5–31.5s | otto-djjl-yuyin | insult | 113.5万播放：电竞经理otto嘴臭语音 |
+| `衣服饱饱_给你换新的` | 13.0s | BV12d4y177TW | 27.5–40.5s | otto-yifu-baobao | — | 93.7万播放：国玉说唱“衣服饱饱，给你换新的” |
+| `牛魔酬宾` | 12.0s | BV1xN4y1F7ia | 7.5–19.5s | otto-niumo-choubin | vulgar/insult | 47.4万播放：牛魔酬宾梗百科 |
+| `啤酒人咋就拉了胯呢_酒桶` | 14.0s | BV1bh411i7c3 | 7.5–21.5s | otto-jiutong-kaida | — | 酒桶拉胯啤酒人二次剪辑片段（实听含游戏音效与“哎，这玩意太慢了”，作副切片使用） |
+| `哈比一直下_哈比下` | 14.0s | BV1434y1z76r | 13.5–27.5s | otto-habixia | — | 210.7万播放：哈比一直下（二创名曲） |
+| `纳尔孩子_没受过这么大委屈` | 14.0s | BV11U4y1X7kT | 41.5–55.5s | otto-naer-haizi, otto-meishouguo-weiqu | — | 23.6万播放：纳尔孩子/没受过这么大委屈出处 |
+| `一个镀层两句话三秒钟四个草五个马` | 15.0s | BV1Zf4y1i796 | 25.0–40.0s | otto-yige-duceng | vulgar/insult | 216.7万播放：一个镀层两句话三秒钟四个草五个马（实听0:07–0:14s为高强度消音连喷） |
+| `吉吉圣经新约_高强度骂观众` | 15.0s | BV1a4411m7BJ | 26.0–41.0s | otto-baizi-duixian | vulgar/insult | 152.5万播放：高强度骂观众/无视超管警告 |
+| `暴力回喷麻辣香锅_辣香老师` | 15.0s | BV1WT421Q7zQ | 27.5–42.5s | otto-laxxiang-laoshi | vulgar/insult | 101.5万播放：老头杯暴力回喷麻辣香锅 |
+| `剑圣惩罚队友_嘴臭破防` | 15.0s | BV1H441197XF | 21.0–36.0s | otto-jiansheng-chengfa | vulgar/insult | 73.8万播放：剑圣惩罚队友嘴臭破防 |
+| `怒喷脑残粉_输SKT就是TheShy问题大` | 15.0s | BV1A4411J7H1 | 48.0–63.0s | otto-theshy-wentida | insult | 72.1万播放：怒喷脑残粉输SKT就是TheShy问题大 |
+| `虚空卡比兽圣经` | 15.0s | BV1c24y1B7nw | 7.0–22.0s | otto-xukong-kabishou | vulgar/insult | 64.3万播放：白银晚期/尊尼获加/虚空卡比兽无消音 |
+| `练功房雪人_谜语人盲僧` | 15.0s | BV1gV411771c | 57.5–72.5s | otto-liangongfang-nunu, otto-miyuren-mangseng | — | 54.9万播放：练功房努努与谜语人盲僧回顾 |
+| `大师晋级赛_一秒十喷` | 15.0s | BV1HL411s7Ui | 26.5–41.5s | otto-yimiaoshipen | vulgar/insult | 54.6万播放：大师晋级赛一秒十喷四个队友 |
+| `又是酒桶_酒桶开大啊` | 15.0s | BV1S4411K7at | 5.5–20.5s | otto-jiutong-kaida | vulgar/insult | 27.3万播放：酒桶拉胯气到破防（实听“酒桶这波是什么B操作啊…真JB气人…怎么就拉了胯了”） |
+| `打野空W_破防狂喷` | 15.0s | BV1nq4y1N7yk | 6.0–21.0s | otto-daye-kongw | vulgar/insult | 50.3万播放：打野空W当场破防狂喷一局 |
+| `百名房管无人生还_棍元璋` | 15.0s | BV1tD4y1S75G | 5.0–20.0s | otto-gunyuanzhang | insult | 17.2万播放：百名房管无人生还棍元璋 |
+| `V5复出_四个王者靠钻一C` | 15.0s | BV1Gi4y1T7Gq | 34.0–49.0s | otto-v5-fuchu | — | 157.9万播放：电棍V5复出四个王者靠钻一C |
+| `白字不是狗_传话太监` | 15.0s | BV1xd4y167GD | 5.0–20.0s | otto-chuanhua-taijian | vulgar/insult | 白字传话太监源直播片段（注：实听5.0–20.0s片段实为尖叫/游戏音乐“啊！我心态崩了”，未精准落到“传话太监”原句，使用前请按源BV重切） |
+| `回家给你马出殡` | 15.0s | BV1St411u7q1 | 9.0–24.0s | otto-chubin | vulgar/insult | 喷大司马粉丝直播切片（注：实听9.0–24.0s片段实为嘴臭抬杠弹幕段“有啥可复盘的呀…这帮崽种”，未精准落到“回家给你马出殡”原句，使用前请按源BV重切） |
+| `皮克斯尾兽化` | 14.0s | BV1oiXWB8ECC | 21.0–35.0s | otto-pikes-weishou | — | 15.3万播放：抓皮克斯尾巴尾兽化名场面 |
+| `求求你别切红牌了` | 15.0s | BV1VB4y1w7u5 | 72.5–87.5s | otto-qie-hongpai | — | 127.4万播放：LDL求求你别切红牌了 |
+| `单手操作怒秀中野` | 15.0s | BV1yi4y1N7Bz | 20.5–35.5s | otto-danshou-caozuo | — | 111.5万播放：LDL单手操作怒秀中野 |
+| `定时爆破Korol` | 15.0s | BV1ox411X7eK | 29.0–44.0s | otto-dingshi-baopo | edgy | 68.7万播放：EDG.korol首播定时爆破事件 |
 
 ### 山泥若（9 条）
 
@@ -90,4 +124,4 @@ python scripts/meme_dict.py get gou-hanjinliang
 1. 先查 `references/meme_dict.json` 是否已有同义条目（合并 `aliases`，不要重复）。
 2. 用 `ffmpeg` 同时切 mp4 与 wav，文件名只用内容+必要的下划线，不含空格。
 3. 更新 `index.json` 与词条 `clips`，运行 `python scripts/meme_dict.py validate` 到 0 错误。
-4. 在词条里写明 `sensitivity` 与 `confidence`；未核实的来源不要写 high。
+4. 在词条里写明 `sensitivity` 与 `confidence`；未核实的来源不要写 high；能量窗未精准命中原句的须在 `note` 如实注明。

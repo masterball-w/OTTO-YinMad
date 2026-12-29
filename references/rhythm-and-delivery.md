@@ -48,6 +48,16 @@
    python scripts/vocal_instrument.py --list-presets
    ```
 
+6. **“嘟嘟嘟”音画联动：吹唢呐动态挂件（`assets/suona/` + `scripts/suona_overlay.py`）**  
+   在创作包含 `otto_dudu` / `嘟嘟嘟` / `愉悦送走` 段落的视频时，同步挂上电棍戴兔耳帽吹真唢呐的透明循环动态（`assets/suona/suona_alpha_loop.webm`，`vp9 yuva420p`，无水印，`848x706`）：
+   ```bash
+   # 按手动时间窗叠加（自动默认右下角抬高 margin_bottom=110px 避开底部歌词）
+   python scripts/suona_overlay.py --video in.mp4 --windows "12.0-18.5,64.0-72.0" --bounce-bpm 128 --out out_suona.mp4
+   # 直接读取 vocal_instrument 编曲 JSON 自动提取 otto_dudu 发声窗并同步弹出
+   python scripts/suona_overlay.py --video in.mp4 --dudu-json work/zoo_score.json --bounce-bpm 128 --out out_suona.mp4
+   ```
+   支持 `--asset` 切换备用绿幕（`suona_gb_1.mp4` 无水印纯绿幕 / `suona_gb_2.mp4` 备用带水印）、`--pos`、`--scale`、`--margin-bottom`、`--mirror` 与 `--chroma` 自定义色键。详情见 `assets/suona/index.json`。
+
 ## 4. 混音、画面封装与检查
 
 `scripts/otto_mad.py mix` 以 `--vocal` 长度为准。先将干声放到含头尾留白的完整时间轴。`--bgm` 选保留的配乐或新伴奏。`--bed` 可重复传入环境音效，缺文件可能被跳过，核实输入与输出。检查残留原唱、原对白和插话重叠。试听辅音、底鼓、唢呐同响的片段，按需减闪避、减重叠或给人声留频段。以下数值只用于起调：
